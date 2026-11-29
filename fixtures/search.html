@@ -1,0 +1,1045 @@
+﻿<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+	<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+	<META HTTP-EQUIV="CACHE-CONTROL" CONTENT="max-age=604800, must-revalidate">
+	<meta name="rating" content="general">
+	<!--<link href="/rss/index.php" rel="alternate" type="application/rss+xml" title="News" />-->
+	<link rel="shortcut icon" href="/img/favicon.ico" type="image/x-icon">
+	<title>Library Genesis</title>
+		
+	<!--[if IE 6]>
+	<style>
+		body {behavior: url("/csshover3.htc");}
+		#menu li .drop {background:url("img/drop.gif") no-repeat right 8px; 
+	</style>
+	<![endif]-->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/css/bootstrap.min.css">	
+	
+<link href="/css/font.min.css" rel="stylesheet">	
+<style>
+nav.navbar .dropdown:hover > .dropdown-menu {
+ display: block; 
+}
+.bd-placeholder-img {
+	font-size: 1.125rem;
+	text-anchor: middle;
+	-webkit-user-select: none;
+	-moz-user-select: none;
+	-ms-user-select: none;
+	user-select: none;
+}
+@media (min-width: 768px) {
+			.bd-placeholder-img-lg {
+			font-size: 3.5rem;
+		}
+	}
+
+.panel-heading .accordion-toggle:after {
+    font-family: "Glyphicons Halflings";  
+    content: "\e114";    
+    float: right;       
+    color: grey;         
+}
+.panel-heading .accordion-toggle.collapsed:after {
+    content: "\e080";   
+}
+.tooltip-inner {
+    max-width: 350px;
+    width: 350px; 
+}
+h1 {
+	display: block; 
+	font-size: 1.8rem; 
+	font-weight: bold; 
+	font-family: Georgia, "Times New Roman", Times, serif;  color: #A00000; 
+}
+#tablelibgen td { 
+	font-family: "Pt Sans", Tahoma, Helvetica, sans-serif; 
+	margin: 0; 
+	padding: 0em 3px; 
+	font-size: 1rem;
+}
+
+#tablelibgen1 td { 
+	font-family: "Pt Sans", Tahoma, Helvetica, sans-serif; 
+	margin: 0; 
+	padding: 0em 3px; 
+	font-size: 1rem;
+}
+
+.taghide {
+    display: none; 
+}
+.taghide + label ~ div {
+    display: none;
+}
+/* оформляем текст label */
+.taghide + label {
+    display: inline-block; 
+}
+/* вид текста label при активном переключателе */
+
+/* когда чекбокс активен показываем блоки с содержанием  */
+.taghide:checked + label + div {
+    display: block; 
+}
+
+
+
+/*.navbar {
+	background-color: #BBBBBB;
+}*/
+	</style>
+
+	<link rel="stylesheet" href="/css/dark-mode.css">
+	<script src="https://code.jquery.com/jquery-3.6.0.min.js" integrity="sha256-/xUj+3OJU5yExlq6GSYGSHk7tPXikynS7ogEvDej/m4=" crossorigin="anonymous"></script>
+<link rel="stylesheet" type="text/css" href="../css/paginator3000.css" />
+<script type="text/javascript" src="../js/paginator3000.js"></script><script data-cfasync="false" async type="text/javascript" src="//je.deuxseethe.com/rUJqARoMIAl18z/146156"></script>
+
+
+
+
+</head>
+<body>    
+<nav class="navbar navbar-expand-md navbar-dark bg-secondary  mb-1">
+  
+   <a class="navbar-brand" href="/index.php">
+    <img src="/img/logo.png"  height="30" alt="">
+  </a>
+  <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+  <div class="collapse navbar-collapse" id="navbarCollapse">
+    <ul class="navbar-nav mr-auto">
+      <li class="nav-item active">
+        <a class="nav-link" href="/community/app.php/article/news">NEWS <span class="sr-only">(current)</span></a>
+      </li>
+      <li class="nav-item active">
+        <a class="nav-link" href="/community/">FORUM <span class="sr-only">(current)</span></a>
+      </li>
+	
+      <li class="nav-item dropdown">
+<a class="btn btn-secondary dropdown-toggle" href="/community/ucp.php?mode=login" role="button" id="dropdownMenuLink"  aria-haspopup="true" aria-expanded="false">
+          LOGIN
+        </a>
+        <div class="dropdown-menu" aria-labelledby="dropdown01">    
+          <a class="dropdown-item" href="/community/ucp.php?mode=register">Register</a>
+        </div>
+      </li>
+      <li class="nav-item dropdown">
+        <a class="btn btn-secondary dropdown-toggle" href="#" role="button" id="dropdownMenuLink"  aria-haspopup="true" aria-expanded="false">
+          DOWNLOAD
+        </a>
+        <div class="dropdown-menu" aria-labelledby="dropdown01">      
+
+          <a class="dropdown-item" href="/mirrors.php">Mirrors</a>
+          <a class="dropdown-item" href="http://libgenfrialc7tguyjywa36vtrdcplwpxaw43h6o63dmmwhvavo5rqqd.onion/">TOR</a>
+
+	<div class="dropdown-divider"></div>
+         <h6 class="dropdown-header">P2P</h6>
+          <a class="dropdown-item" href="/torrents/">Torrents</a>
+          <a class="dropdown-item" href="https://ipdl.cat/data/torrents.html">Torrents status</a>
+          <a class="dropdown-item" href="/nzb/">Usenet (*.nzb)</a>
+          <a class="dropdown-item" href="/soft/">Soft</a>
+	<!--https://phillm.net/libgen-stats-table.php-->
+
+
+
+
+	<div class="dropdown-divider"></div>
+         <h6 class="dropdown-header">DB Dumps</h6>
+          <a class="dropdown-item" href="/dirlist.php?dir=dbdumps">Libgen</a>
+          <a class="dropdown-item" href="http://libgen.rs/dbdumps/">libgen.rs (gen.lib.rus.ec)</a>
+
+	<!--<div class="dropdown-divider"></div>
+ 	 <a class="dropdown-item" href="/magz0/">Unsorted magz</a>
+ 	 <a class="dropdown-item" href="/fict0/">Unsorted fiction</a>
+
+	 <a class="dropdown-item" href="/comics4/">Unsorted comics</a>
+        </div>-->
+
+      </li>
+
+      <li class="nav-item dropdown">
+        <a class="btn btn-secondary dropdown-toggle" href="librarian.php" role="button" id="dropdownMenuLink"  aria-haspopup="true" aria-expanded="false">
+          UPLOAD
+        </a>
+        <div class="dropdown-menu" aria-labelledby="dropdown01">  
+          <a class="dropdown-item" href="ftp://ftp.libgen.bz/upload/">FTP</a> 
+        </div>
+      </li>
+
+      <li class="nav-item dropdown">
+        <a class="btn btn-secondary dropdown-toggle" href="/index.php?req=fmode:last&topics1=all" role="button" id="dropdownMenuLink"  aria-haspopup="true" aria-expanded="false">
+          LAST
+        </a>
+
+        <div class="dropdown-menu" aria-labelledby="dropdown01">
+	<a class="dropdown-item" href="/index.php?req=fmode:last&topics1=all"><b>Files</b></a>
+
+          <a class="dropdown-item" href="/index.php?req=fmode:last&topics%5B%5D=l">Libgen</a>
+          <a class="dropdown-item" href="/index.php?req=fmode:last&topics%5B%5D=a">Scientific Articles</a> 
+          <a class="dropdown-item" href="/index.php?req=fmode:last&topics%5B%5D=f">Fiction</a> 
+          <a class="dropdown-item" href="/index.php?req=fmode:last&topics%5B%5D=c">Comics</a> 
+          <a class="dropdown-item" href="/index.php?req=fmode:last&topics%5B%5D=m">Magazines</a> 
+          <a class="dropdown-item" href="/index.php?req=fmode:last&topics%5B%5D=s">Standards</a> 
+          <a class="dropdown-item" href="/index.php?req=fmode:last&topics%5B%5D=r">Fiction RUS</a>
+	<div class="dropdown-divider"></div>
+          <a class="dropdown-item" href="/index.php?req=mode:last&curtab=e">Editions</a> 
+          <a class="dropdown-item" href="/index.php?req=mode:last&curtab=s">Series</a>
+          <a class="dropdown-item" href="/index.php?req=mode:last&curtab=p">Publishers</a> 
+        <!--  <a class="dropdown-item" href="/index.php?req=mode:last&curtab=f">Files</a> -->
+          <a class="dropdown-item" href="/index.php?req=mode:last&curtab=a">Authors</a> 
+          <a class="dropdown-item" href="/index.php?req=mode:last&curtab=w">Works</a>
+
+
+  
+        </div>
+
+
+      </li>
+
+      <li class="nav-item dropdown">
+        <a class="btn btn-secondary dropdown-toggle" href="#" role="button" id="dropdownMenuLink"  aria-haspopup="true" aria-expanded="false">
+          OTHERS
+        </a>
+
+        <div class="dropdown-menu" aria-labelledby="dropdown01">  
+          <a class="dropdown-item" href="json.php">API</a> 
+          <a class="dropdown-item" href="rss.php">RSS</a> 
+          <a class="dropdown-item" href="top.php">Top 100 users</a> 
+          <a class="dropdown-item" href="stat.php">Stats</a>
+
+	<a class="dropdown-item" href="topics.php">Topics</a>
+
+          <a class="dropdown-item" href="batchsearchindex.php">Batch search</a>  
+          <a class="dropdown-item" href="biblioservice.php">Bibliographic services</a>
+          <a class="dropdown-item" href="https://wiki.mhut.org/software:libgen_desktop">Libgen librarian for desktop</a>
+
+
+          <a class="dropdown-item" href="/code/">Source (PHP)</a>
+          <a class="dropdown-item" href="/soft/">LG soft</a>
+          <!--<a class="dropdown-item" href="/import/">Import local files in LG format</a>-->
+          <a class="dropdown-item" href="https://z-library.se/fulltext/">Full text search</a>
+
+
+
+        </div>
+      </li>
+
+
+
+     <!-- <li class="nav-item dropdown">
+        <a class="btn btn-secondary dropdown-toggle" href="topics.php" role="button" id="dropdownMenuLink"  aria-haspopup="true" aria-expanded="false">
+          Topics
+        </a>
+      </li>
+-->
+
+      <li class="nav-item dropdown">
+        <a class="btn btn-secondary dropdown-toggle" href="#" role="button" id="dropdownMenuLink"  aria-haspopup="true" aria-expanded="false">
+          LINKS
+        </a>
+
+        <div class="dropdown-menu" aria-labelledby="dropdown01">  
+
+
+          
+          <a class="dropdown-item" href="http://sci-hub.ru">Sci-hub</a> 
+          <a class="dropdown-item" href="http://magzdb.org">Magzdb.org</a>
+
+          <a class="dropdown-item" href="http://nlr.ru/rlin/Periodika_rus.php">РНБ</a>
+          <a class="dropdown-item" href="http://rsl.ru/">РГБ</a>
+          <a class="dropdown-item" href="http://loc.gov/">LOC</a>
+          <a class="dropdown-item" href="https://comicvine.gamespot.com/">ComicVine</a>
+          <a class="dropdown-item" href="http://cyberleninka.ru/">Cyberleninka</a>
+          <a class="dropdown-item" href="http://lib.rus.ec/">Lib.rus.ec</a>
+          <a class="dropdown-item" href="http://flibusta.is/">Flibusta.is</a>
+          <a class="dropdown-item" href="http://goodreads.com/">Goodreads.com</a>
+          <a class="dropdown-item" href="http://worldcat.org/">Worldcat.org</a>
+          <a class="dropdown-item" href="https://wiki.archiveteam.org/">Archive team</a>
+          <a class="dropdown-item" href="https://www.reddit.com/r/libgen/">Reddit</a>
+          <a class="dropdown-item" href="http://annas-archive.org/">Anna's Archive</a>
+          <a class="dropdown-item" href="https://welib.org/">Welib</a>
+          <a class="dropdown-item" href="https://open-slum.org/">The Shadow Library Uptime Monitor</a>
+
+        </div>
+
+      </li>
+
+
+      <li class="nav-item dropdown">
+        <a class="btn btn-secondary" href="index.php?req=mode:req&curtab=e" role="button" id="dropdownMenuLink"  aria-haspopup="true" aria-expanded="false">
+          WANTED
+        </a>
+      </li>
+
+    </ul>
+  </div>
+
+  <div class="nav-link">
+
+    <div class="custom-control custom-switch">
+      <input type="checkbox" class="custom-control-input" id="darkSwitch">
+      <label class="custom-control-label" for="darkSwitch">🌓</label>
+    </div>
+    <script src="/js/dark-mode-switch.js"></script>
+  </div>
+   <a class="navbar-brand" href="setlang.php?req=frankenstein&curtab=f&lang=ru">RU</a>
+</nav>
+<form class="card p-2 needs-validation" novalidate id="formlibgen" action="index.php" enctype="multipart/form-data" METHOD="GET">
+<div class="input-group mb-3" >
+	<input autofocus type="text" class="form-control" placeholder="Input value" name="req" aria-label="input text" aria-describedby="button-addon2" value="frankenstein" required>
+	<div class="input-group-append">
+	<button class="btn btn-outline-secondary"  id="button-addon2" type="submit">&nbsp;&nbsp;&nbsp;&nbsp;&#128269;&nbsp;&nbsp;&nbsp;&nbsp;</button>
+	</div>
+
+	<div class="invalid-feedback">Input value</div>
+</div>
+
+<div class="container-fluid">
+	<div class="row">
+		<div class="col-8">	
+			<div class="d-block" id="topic">
+				<strong>Search in fields:</strong>
+				<input type="checkbox" checked class="column-input" id="colt" name="columns[]" value="t">
+				<label class="column-label" for="coltitle">Title</label>
+				<input type="checkbox" checked class="column-input" id="cola" name="columns[]" value="a">
+				<label class="column-label" for="colauthor">Author(s)</label>
+				<input type="checkbox" checked class="column-input" id="cols" name="columns[]" value="s">
+				<label class="column-label" for="colseries">Series</label>
+				<input type="checkbox" checked class="column-input" id="coly" name="columns[]" value="y">
+				<label class="column-label" for="colyear">Year</label>
+				<input type="checkbox" checked class="column-input" id="colp" name="columns[]" value="p">
+				<label class="column-label" for="colpublisher">Publisher</label>
+				<input type="checkbox" checked class="column-input" id="coli" name="columns[]" value="i">
+				<label class="column-label" for="colisbn">ISBN</label>
+	  		</div>
+	
+	  		<div class="d-block" id="object">
+				<strong>Search in objects:</strong>
+				<input type="checkbox" checked class="column-input" id="objf" name="objects[]" value="f">
+				<label class="column-label" for="objf">Files</label>
+				<input type="checkbox" checked class="column-input" id="obje" name="objects[]" value="e">
+				<label class="column-label" for="obje">Editions</label>
+				<input type="checkbox" checked class="column-input" id="objs" name="objects[]" value="s">
+				<label class="column-label" for="objs">Series</label>
+				<input type="checkbox" checked class="column-input" id="obja" name="objects[]" value="a">
+				<label class="column-label" for="obja">Authors</label>
+				<input type="checkbox" checked class="column-input" id="objp" name="objects[]" value="p">
+				<label class="column-label" for="objp">Publishers</label>
+				<input type="checkbox" checked class="column-input" id="objw" name="objects[]" value="w">
+				<label class="column-label" for="objw">Works</label>
+			</div>
+			<div class="d-block" id="column">
+				<strong>Search in topics :</strong>
+				<input type="checkbox" checked class="column-input" id="topl" name="topics[]" value="l" >
+				<label class="column-label" for="topl">Libgen</label>
+				<input type="checkbox" checked class="column-input" id="topc" name="topics[]" value="c" >
+				<label class="column-label" for="topc">Comics</label>
+				<input type="checkbox" checked class="column-input" id="topf" name="topics[]" value="f" >
+				<label class="column-label" for="topf">Fiction</label>
+				<input type="checkbox" checked class="column-input" id="topa" name="topics[]" value="a" >
+				<label class="column-label" for="topa">Scientific Articles</label>
+				<input type="checkbox" checked class="column-input" id="topm" name="topics[]" value="m" >
+				<label class="column-label" for="topm">Magazines</label>
+				<input type="checkbox" checked class="column-input" id="topr" name="topics[]" value="r" >
+				<label class="column-label" for="topr">Fiction RUS</label>
+				<input type="checkbox" checked class="column-input" id="tops" name="topics[]" value="s" >
+				<label class="column-label" for="tops">Standards</label>
+			</div>
+ 		</div>
+		<div class="col-4">
+
+			<!--<div >
+				<strong>Results per page:</strong>
+
+				<div class="custom-control custom-radio custom-control-inline">
+				<input type="radio" id="res25" name="res" class="custom-control-input" value="25" checked>
+				<label class="custom-control-label" for="res25">25</label>
+				</div>
+				<div class="custom-control custom-radio custom-control-inline">
+				<input type="radio" id="res50" name="res" class="custom-control-input" value="50" >
+				<label class="custom-control-label" for="res50">50</label>
+				</div>
+				<div class="custom-control custom-radio custom-control-inline">
+				<input type="radio" id="res100" name="res" class="custom-control-input" value="100" >
+				<label class="custom-control-label" for="res100">100</label>
+
+				</div>
+ 			</div>
+			-->
+			<div class="d-block">
+				<table><tr><td>
+					<div class="custom-control custom-switch">
+						<input type="checkbox" class="custom-control-input" id="covers" name="covers" >
+						<label class="custom-control-label" for="covers"><strong>Show Covers</strong></label>
+						<script type="text/javascript">
+						$("input[id=covers]").change(function(){
+							if($(this).is(":checked")==false)
+							{
+								document.cookie = "covers=; expires=Thu 01-Jan-70 00:00:01 GMT;";
+							}
+						});				
+						</script>
+					</div>
+					</td><td> 
+					<div class="custom-control custom-switch">
+						<input type="checkbox" class="custom-control-input" id="showch" name="showch" >
+						<label class="custom-control-label" for="showch"><strong>Show chapters</strong></label>
+						<script type="text/javascript">
+						$("input[id=showch]").change(function(){
+							if($(this).is(":checked")==false)
+							{
+								document.cookie = "showch=; expires=Thu 01-Jan-70 00:00:01 GMT;";
+							}
+						});				
+						</script>
+					</div>
+				</td></tr></table>
+
+ 			</div>
+
+			<div class="d-block">
+
+				<div class="custom-control custom-switch">
+					<input type="checkbox" class="custom-control-input" id="gmode" name="gmode" >
+					<label class="custom-control-label" for="gmode" ><strong>Google mode <a href="#" data-toggle="modal" data-target="#googlemodemodal">?</a></strong></label>
+					<script type="text/javascript">
+					$("input[id=gmode]").change(function(){
+						if($(this).is(":checked")==false)
+						{
+							document.cookie = "gmode=; expires=Thu 01-Jan-70 00:00:01 GMT;";
+						}
+					});
+					</script>
+					
+				</div>
+ 			</div>
+
+			<div >
+
+
+				<strong>Seach in files:</strong>
+
+				<div class="custom-control custom-radio custom-control-inline">
+				<input type="radio" id="all" name="filesuns" class="custom-control-input" value="all" checked>
+				<label class="custom-control-label" for="all">All</label>
+				</div>
+				<div class="custom-control custom-radio custom-control-inline">
+				<input type="radio" id="sort" name="filesuns" class="custom-control-input" value="sort" >
+				<label class="custom-control-label" for="sort">Only sorted</label>
+				</div>
+				<div class="custom-control custom-radio custom-control-inline">
+				<input type="radio" id="unsort" name="filesuns" class="custom-control-input" value="unsort" >
+				<label class="custom-control-label" for="unsort">Only uns.</label>
+				</div>
+
+
+
+ 			</div>
+
+ 		</div>
+	</div>
+</div>
+</form><ul class="nav nav-tabs "><li class="nav-item">
+ <a class="nav-link active " href="/index.php?req=frankenstein&curtab=f">Files <span class="badge badge-primary">5442</span> <i>Showing the first  2000</i></a>
+</li><li class="nav-item">
+ <a class="nav-link  " href="/index.php?req=frankenstein&curtab=e">Editions <span class="badge badge-primary">6120</span></a>
+</li><li class="nav-item">
+ <a class="nav-link  " href="/index.php?req=frankenstein&curtab=s">Series <span class="badge badge-primary">171</span></a>
+</li><li class="nav-item">
+ <a class="nav-link  " href="/index.php?req=frankenstein&curtab=a">Authors <span class="badge badge-primary">0</span></a>
+</li><li class="nav-item">
+ <a class="nav-link  " href="/index.php?req=frankenstein&curtab=p">Publishers <span class="badge badge-primary">1</span></a>
+</li><li class="nav-item">
+ <a class="nav-link  " href="/index.php?req=frankenstein&curtab=w">Works <span class="badge badge-primary">1718</span></a>
+</li><li class="navbar-right" style="float: right !important;"><a class="nav-link" href="/json.php?object=f&ids=1973,1976,1983,308099,340865,1328575,1328576,1328577,1328597,1669757,1669759,1748547,1748550,1855703,1861427,1861430,2044555,2086112,2086741,2114942,108163634,96777808,96786704,93554259,93603169,96777809,96777810,96789041,101353020,113754761,2819,1495927,93554122,93603168,97329265,98132680,98724089,98833573,101353025,529,1968,1969,1970,1971,1972,1974,1975,1977,1978,1979,1980,1982,1984,12960,17027,18586,20897,20898,21594,21687,22242,22508,22509,24913,37124,38146,40244,44573,45326,45327,45328,45329,48057,54629,54631,54632,54633,54634,59147,59148,59149,59150,59151,59152,59153,59154,59155,59156,59157,59158,59159,59160,66256,70375,77263,79154,79155,79156,79157,79158,85393,85394,85395,87513,87514,87515,100322,100323,100324,100325,100326,100327,100328,100329,100330,100331,100445,105803,105849,105850,105851,105852,105853,105854,105855,105856,105857,105858,105859,105860,105861,105862,105863,105864,105865,105866,105867,105868,105869,105870,105871,105872,105873,105874,105875,105876,105877,105878,105879,105880,105881,116634,118104,118105,118106,118107,118108,118109,123620,123626,127729,128609,128610,130651,156076,186898,191755,197199,198485,201356,205096,205810,205814,209112,209113,209114,209115,209116,209117,267155,292822,296952,306809,306810,306811,306812,308094,308095,308096,308097,308098,308100,308101,308102,308103,308104,308105,308106,313649,319770,326473,331204,332208,332434,334290,338217,354047,358220,363001,365631,366887,383622,507936,531724,533717,583877,584325,590284,609917,610032,612453,612454,661129,661130,698436,698521,699858,701640,706795,719831,719942,722378,723144,724148,724149,724150,724151,786158,804606,807279,807280,807281,807282,807283,807284,807285,807286,807287,807288,809246,809247,809248,809251,888904,906557,906650,911441,934799,938556,962793,965902,969534,969568,969860,976975,976976,976977,981629,981630,981631,981632,991511,994182,1060921,1061655,1061656,1061657,1061658,1061659,1061660,1061661,1061662,1061663,1061664,1120599,1120600,1120601,1126275,1214613,1214614,1214615,1214616,1215818,1215819,1215820,1215821,1215822,1215823,1215824,1217350,1217351,1241215,1241216,1241217,1241218,1241219,1241220,1241221,1241222,1241223,1241224,1241225,1241226,1245784,1249950,1249951,1249952,1249953,1249954,1249955,1249956,1255386,1255387,1300574,1300575,1327541,1327542,1327543,1327544,1327545,1327546,1327547,1327548,1327549,1327550,1327551,1327552,1327553,1327554,1327555,1327556,1328545,1328546,1328547,1328548,1328549,1328550,1328551,1328552,1328553,1328554,1328555,1328556,1328557,1328558,1328559,1328560,1328561,1328562,1328563,1328564,1328565,1328566,1328567,1328568,1328569,1328570,1328571,1328572,1328573,1328574,1328578,1328579,1328580,1328581,1328582,1328583,1328584,1328585,1328586,1328587,1328588,1328589,1328590,1328591,1328592,1328593,1328594,1328595,1328596,1328598,1356911,1370697,1370698,1370699,1370700,1370701,1370702,1370703,1370704,1370705,1370706,1370707,1370708,1370709,1370710,1370711,1370713,1421279,1444081,1444082,1452427,1452429,1452430,1452431,1452433,1452434,1452436,1452437,1452439,1452440,1452442,1452443,1452444,1452445,1452446,1452448,1452449,1452450,1452452,1452453,1452455,1452456,1452457,1452459,1452460,1452461,1452463,1452464,1452465,1452466,1452467,1452469,1452470,1452472,1452473,1452475,1452476,1452478,1452479,1452481,1452482,1452484,1452485,1452486,1452487,1452489,1452490,1452491,1452492,1452494,1474733,1474774,1480012,1484691,1569512,1569513,1569514,1569516,1569517,1569519,1569520,1569521,1569523,1569524,1569527,1569529,1569530,1579503,1606617,1606618,1606619,1606620,1606621,1606622,1606623,1606624,1606625,1606626,1608632,1608633,1608634,1608635,1608636,1608637,1608638,1608639,1608640,1608641,1608642,1608643,1608644,1634433,1634435,1668721,1668722,1668724,1669743,1669744,1669745,1669746,1669747,1669748,1669749,1669750,1669751,1669752,1669753,1669754,1669755,1669756,1669758,1694868,1694869,1694870,1694872,1694873,1694874,1694876,1694878,1694879,1694881,1694882,1694890,1694891,1694896,1694897,1694898,1694899,1694900,1694901,1694902,1700208,1709202,1709203,1748499,1748500,1748501,1748505,1748507,1748508,1748509,1748510,1748511,1748512,1748513,1748514,1748519,1748521,1748522,1748524,1748527,1748528,1748530,1748531,1748534,1748535,1748540,1748541,1748543,1748545,1748548,1748551,1748556,1748557,1748558,1748560,1748561,1748562,1748563,1748565,1748567,1748568,1748569,1748570,1748573,1748574,1748575,1748577,1748578,1748580,1748581,1748582,1748584,1762685,1774732,1778411,1778412,1778413,1778414,1778415,1778416,1781341,1781343,1789502,1790503,1790504,1790505,1790506,1790507,1790508,1790511,1790512,1790513,1790514,1790515,1790516,1790517,1790518,1790519,1790520,1790521,1790522,1790523,1790524,1790525,1790526,1790527,1790528,1790529,1792868,1792869,1792870,1792871,1792872,1792873,1792874,1792875,1792876,1792877,1792878,1792879,1792880,1797117,1797118,1804046,1805192,1805193,1805194,1805195,1805196,1813726,1819897,1823282,1823283,1823284,1823285,1823286,1829391,1829392,1829393,1829394,1829395,1829396,1829397,1829398,1829399,1829400,1831459,1835807,1837554,1837555,1837556,1837557,1840047,1840714,1840730,1858382,1859906,1859907,1861428,1861429,1879568,1879569,1881397,1881398,1881400,1881401,1881403,1881404,1881406,1881407,1883796,1894841,1898070,1898071,1898072,1898073,1898074,1898075,1898076,1898077,1898078,1898079,1970904,1970905,1971000,1972100,1982102,1982103,1982104,1982105,1982106,1982107,1982108,1982109,1982110,1982111,1982112,1983653,1983654,1993448,1993558,1993559,1993560,1993561,1993562,1993563,1993564,2001400,2001401,2001402,2001403,2001404,2001405,2001406,2001407,2001408,2001409,2012546,2012547,2013432,2013433,2013434,2013435,2013436,2013437,2013438,2013439,2013440,2013441,2013442,2015816,2016188,2017219,2017836,2017837,2017838,2017839,2021140,2021141,2021142,2021143,2021144,2021145,2021146,2045885,2047328,2047329,2047330,2047331,2047332,2047333,2047334,2047373,2049356,2051867,2058798,2059399,2062161,2062581,2062663,2063146,2063854,2064620,2067363,2070248,2070859,2073141,2073802,2076624,2077503,2077536,2080797,2081234,2082795,2083441,2087912,2089701,2090463,2092731,2093520,2095949,2096359,2096454,2098524,2100357,2102410,2102477,2103416,2103639,2105079,2106106,2106893,2108040,2108205,2109249,2112343,2115354,2115605,2117368,2118769,2124419,2124536,2126258,2127591,2127912,2128080,2128208,2129615,2132862,2133034,2137014,2140092,2905991,2905993,4287177,4454103,4454104,4454105,4454106,4454108,4454119,4454132,4454152,4454153,4454154,4454155,4454156,4454157,4454453,4542591,4594929,4595309,5380061,5393963,5393971,5513867,6058775,6292611,6292612,6367276,6367277,6367278,6367279,6367280,6367281,6367284,6367286,6367288,6427547,91773627,96899979,98608995,98608996,98638064,98654181,98654222,98808568,99045324,99046095,99070916,100131227,100333599,100401638,100418189,100419881,100802940,101131483,101443836,102148802,102495674,102495691,103000132,103009396,103009397,103009398,103089778,104896476,104896523,108362853,108365291,108365303,108365319,108365322,108365338,108365343,108365346,108365348,112766715,113473589,113754758,113815631,114966776,116238786,116238793,116238799,115954506,93392040,115957396,116632015,116645264,772670,5184663,93554123,93554124,93763973,98501666,98501668,98501669,116238733,1981,58416,58418,433784,433785,433786,433787,533608,533609,553108,846033,1149579,70516762,70595192,73662477,80008633,93573483,93614129,93670076,93670077,96789042,99889104,100085554,100529802,100767613,101705736,101779033,107243512,107290813,107290816,110843386,110851641,110862882,112712811,112712812,112810036,112827685,113489691,113581535,113843727,114514972,114514973,114514974,114514975,115546380,115546381,115546383,116238745,1192,1193,3075,3076,3077,3078,58415,58417,58419,58420,58421,58422,58423,58425,59200,155052,155053,155054,155055,156077,156078,307376,349311,455082,455083,489228,511657,533610,533611,533613,533615,533617,533619,533620,533621,533624,533625,533627,533628,533629,572354,573071,720019,722638,722663,848504,848506,877315,930362,949261,949262,949263,949264,949266,949267,949268,949269,949271,949272,949274,949280,1066670,1111669,1111670,2794807,2817831,4365840,5682059,5682060,6217516,6519473,14134800,14136567,16490341,33279676,33279836,34759925,44795067,53717639,54787349,54924907,56275236,65572384,65584242,70595191,70595193,73208597,73662475,74090378,74090379,74090380,74090381,74090384,75813885,78928535,80521583,81351556,82207956,85686626,87577406,87939080,91079690,91079691,91079692,93505882,96093493,96833925,97481901,98184398,99829148,100295395,100336779,100359216,100374510,100398543,100398545,100398547,100786469,100976581,101188362,101209718,101353023,101353027,101354853,101710357,101891500,102508722,102569049,102569063,102569064,102824991,102909636,102909637,102909638,103369944,103373857,103373861,103374855,103375827,103375830,103375833,103377208,103377298,103377426,103381028,103382836,103386264,103386311,103386974,103534437,103534440,103570814,103570815,103572595,103577847,103577878,103581718,103582547,103583165,103686955,105448824,106684242,107243510,107243511,107261463,107261464,107286480,107286481,107289954,107289955,107289956,107289957,107289958,107290814,107290815,107845946,107847869,107847895,110833635,110843467,110845909,110856447,110859393,110865876,110866334,110867197,111130864,112160699,112192308,112712808,112712810,113199994,113529071,113838817,114539505,114601117,114972252,115676852,115676853,115676854,115676855,115676856,115676857,115676858,115676859,115676860,115676861,115676862,115676863,115676864,115676865,115676866,115773206,115773207,115847620,115847621,115848420,115864664,115889899,115890002,116181596,116276879,116476260,116553808,116555469,116555495,116556674,116557218,116557643,116558477,116560623,116561121,116561547,116567429,116567430,116567563,116567564,116568021,116568839,116568840,116568841,116568842,116568843,116568844,116568845,116568846,116568847,116568848,116568849,116569914,116569941,116569942,116569943,116569944,116570029,116570030,116570031,116570032,116570033,116574028,116574056,116574537,116580850,116581477,116581478,5440,5562,5593,5955,29036,58438,58439,58451,59223,74992,151145,152273,154980,157983,158226,158227,158826,172697,176524,176541,176542,190960,190961,190962,190963,190964,190965,192308,192309,193842,195638,196406,218054,220738,220739,220740,220741,220742,220743,226256,229854,251682,332886,347676,348819,373280,373281,373282,373298,373388,375194,375609,380914,381870,383454,388840,390633,392502,412210,414937,418463,431475,434526,446216,447949,475024,475094,482685,485807,485810,485813,485816,487735,487737,492478,510517,527814,532402,533918,540988,543268,552296,557043,563146,586714,587422,598145,699925,711320,726614,727096,727097,727121,729413,805343,806334,850706,858946,872939,874115,876084,911988,946577,956338,956339,956340,956341,957214,978893,990245,1046526,1046527,1046528,1046529,1046530,1046531,1061958,1068941,1068942,1096710,1118950,1133791,1135091,1137474,1137475,1137476,1137477,1137478,1137479,1138654,1139029,1139677,1139738,1158838,1167231,1168753,1189724,1191966,1192539,1207989,1356912,1356913,1370712,1480013,1480014,1480016,1480017,1484805,1484806,1484807,1484814,1484815,1634432,1634434,1647605,1694932,1748502,1748503,1748504,1748515,1748516,1748526,1748533,1748538,1748544,1748552,1748554,1748566,1748571,1755600,1762869,1762870,1762871,1762872,1762873,1771259,1785471,1790130,1790131,1790132,1806064,1806065,1810484,1821607,1849280,1849281,1850607,1850608,1850634,1850635,1850637,1850676,1850677,1850693,1850700,1850712,1850721,1856005,1858383,1859630,1859908,1869091,1869092,1869093,1886676,1886677,1887151,1887153,1970897,1972105,1972106,1973739,1975004,1988256,2044618,2045789,2059284,2076851,2106045,2120298,2128253,2137694,2145595,2147150,2149821,2150900,2151814,2596444,2614188,2681928,2710244,2775906,2811607,2832892,2864484,2873540,2905992,3014067,3014174,3014200,3014204,3054302,3074906,3090231,3100542,3138087,3151534,3198766,3280610,3311076,3385549,3445681,3469134,3518481,4066000,4066001,4066002,4066003,4079471,4079472,4079473,4079474,4079475,4079476,4104986,4104987,4104988,4104989,4166460,4166461,4166462,4166463,4175144,4179438,4186899,4187743,4187778,4194263,4195952,4217106,4219821,4226899,4226900,4226901,4226902,4233913,4233914,4233915,4233916,4238125,4241229,4252192,4287063,4287072,4287074,4287075,4287076,4287080,4287081,4287082,4287089,4287090,4287091,4287112,4287113,4287175,4287176,4287180,4303248,4303249,4303424,4303425,4303426,4307249,4307250,4343214,4343219,4343220,4343223,4343224,4349268,4363914,4364669,4370794,4370798,4381104,4381105,4381106,4388062,4389142,4389143,4428782,4428783,4430078,4430079,4430080,4430081,4432102,4433852,4447507,4454031,4454032,4454033,4454068,4454069,4454070,4454071,4454090,4454091,4454092,4454093,4454107,4454247,4454248,4454249,4454250,4454438,4454439,4454466,4454467,4454474,4458834,4471836,4471837,4471838,4471844,4471845,4476663,4476696,4476697,4476698,4476699,4476700,4476701,4476702,4476703,4476704,4496296,4496300,4515275,4515642,4515643,4528444,4534849,4555234,4569132,4572309,4572310,4578406,4581157,4588480,4589482,4589483,4589484,4590990,4590991,4594857,4594858,4594859,4594877,4594882,4594888,4594917,4594918,4594950,4594985,4595013,4595014,4595015,4595051,4595111,4595112,4595125,4595126,4595169,4595170,4595191,4595192,4595300,4595305,4595318,4607523,4608159,4608170,4628210,4628211,4628212,4628213,4628214,4630388,4630389,4646232,4654798,4654799,4654800,4662136,4668833,4685697,4688156,4688157,4691396,4701458,4701508,4712829,4727470,4727483,4742217,4742251,4742252,4742253,4742254,4742255,4742311,4742312,4742313,4742314,4742315,4742316,4742317,4742318,4742319,4743999,4746748,4749865,4750098,4769909,4769910,4769911,4773146,4773147,4779121,4779122,4779127,4779178,4779179,4781987,4795346,4795711,4795712,4799221,4808725,4811295,4811296,4811297,4823819,4824199,4824803,4831651,4831652,4852082,4852083,4869362,4872820,4872821,4872822,4881916,4881935,4881936,4882560,4886391,4886392,4886393,4890790,4897855,4900221,4900222,4900223,4906157,4906293,4908672,4908673,4908674,4913052,4913053,4913054,4929974,4937373,4947495,4959796,4962006,4967147,4967148,4972681,5003967,5006658,5012049,5024489,5024490,5029548,5044210,5044211,5044212,5046470,5056507,5067902,5068865,5070066,5072844,5103347,5103348,5113790,5113791,5113792,5113793,5113794,5113795,5113796,5113797,5113798,5152239,5156236,5159332,5159333,5159334,5168374,5179446,5183011,5186015,5186502,5211978,5211979,5213232,5217238,5221037,5223977,5223978,5225814,5229199,5239187,5243472,5243473,5244723,5250249,5250971,5251675,5253537,5253788,5277893,5277894,5279114,5281913,5281914,5281915,5281916,5281917,5281918,5285451,5293018,5299273,5300066,5300228,5300229,5303565,5339250,5339251,5339252,5348867,5348868,5348869,5353696,5353697,5353698,5353699,5353700,5353701,5361244,5361245,5361246,5361419,5361420,5361421,5368785,5368786,5368787,5372487,5372488,5372489,5393957,5393958,5393959,5393960,5393961,5393962,5393964,5393965,5393966,5393967,5393968,5393969,5393970,5393972,5393973,5407220,5426084,5428977,5433258,5441205,5441206,5452517,5459387,5470210,5470215,5494804,5499987,5507166,5507167,5507168,5513868,5520907,5546788,5549838,5550812,5566035,5567197,5567198,5567199,5569647,5571850,5605122,5607283,5619895,5619896,5621753,5626772,5626773,5627089,5631959,5632507,5637115,5637495,5640286,5646081,5654685,5660189,5664666,5671940,5671964,5681661,5681662,5681663,5681664,5725092,5734414,5740696,5744345,5746192,5746193,5747263,5751975,5759758,5759770,5766351,5769275,5769276,5769277,5769278,5769279,5778306,5778307,5790574,5790575,5810348,5810350,5837068,5840872,5840873,5840874,5865863,5876253,5881122,5883905,5895310,5900858,5900859,5900860,5900861,5900862,5912852,5912853,5917877,5920845,5920846,5921307,5922816,5924611,5924669,5947417,5952843,5952844,5953199,5957015,5965139,5965140,5965141,5965142,5965143,5965144,5969962,5982672,5982673,5994819,5996210,5997800,5997801,5997930,5997931,5999540,5999541,6025329,6027555,6053917,6059667,6061308,6064784,6069996,6070337"><font color="black">JSON</font></a></li> </ul><div style="text-align: center;" class="paginator" id="paginator_example_top"></div><script type="text/javascript">paginator_example_top = new Paginator("paginator_example_top", 80, 25, 1, "/index.php?req=frankenstein&curtab=f&order=&ordermode=desc&filesuns=all&page=" );</script><table class="table  table-striped" id="tablelibgen"><thead><tr>
+
+<th scope="col" class="first_col"><nobr>
+ID <a href="/index.php?req=frankenstein&curtab=f&order=f_id&ordermode=asc">&#8597</a> 
+Time add. <a href="/index.php?req=frankenstein&curtab=f&order=time_added&ordermode=asc">&#8597</a> 
+Title <a href="/index.php?req=frankenstein&curtab=f&order=title&ordermode=asc">&#8597</a> 
+Series <a href="/index.php?req=frankenstein&curtab=f&order=series&ordermode=asc">&#8597</a></nobr></th>
+<th scope="col"><nobr>Author(s) <a href="/index.php?req=frankenstein&curtab=f&order=author&ordermode=asc">&#8597</a></nobr></th>
+<th scope="col"><nobr>Publisher <a href="/index.php?req=frankenstein&curtab=f&order=publisher&ordermode=asc">&#8597</a></nobr></th>
+<th scope="col"><nobr>Year <a href="/index.php?req=frankenstein&curtab=f&order=year&ordermode=asc">&#8597</a></nobr></th>
+<th scope="col">Language</th>
+<th scope="col">Pages</th>
+<th scope="col"><nobr>Size  <a href="/index.php?req=frankenstein&curtab=f&order=filesize&ordermode=asc">&#8597</a></nobr></th>
+<th scope="col"><nobr>Ext. <a href="/index.php?req=frankenstein&curtab=f&order=extension&ordermode=asc">&#8597</a></nobr></th>
+<th scope="col">Mirrors</th>
+</tr></thead><tbody><tr>
+
+<td><b><a href="series.php?id=382973">Frankenstein, Agent of S. H. A. D. E.   </a><a data-toggle="tooltip" data-placement="right" data-html="true" title="Add/Edit : 2015-07-06/2022-08-21; ID: 1973<br>Frankenstein, Agent of S.H.A.D.E. #005 - Frankenstein, Agent of S.H.A.D.E. Vs. O.M.A.C." href="edition.php?id=142558809"><i> #5</i></a></b><br><a data-toggle="tooltip" data-placement="right" data-html="true" title="Add/Edit : 2015-07-06/2022-08-21; ID: 1973<br>Frankenstein, Agent of S.H.A.D.E. #005 - Frankenstein, Agent of S.H.A.D.E. Vs. O.M.A.C." href="edition.php?id=142558809">Frankenstein, Agent of S. H. A. D. E. Vs O. M. A. C. <i></i></a> 
+<nobr><span class="badge badge-primary"><a data-toggle="tooltip" data-placement="bottom" data-html="true" title="Comics issue">c</a></span> 
+<span class="badge badge-secondary"">c 1207867</span></nobr>
+<font size=1 color="gray"><br>Frankenstein, Agent of S.H.A.D.E. #005 - Frankenstein, Agent of S.H.A.D.E. Vs. O.M.A.C. <br><b>1280x1968px 72dpi</b></font>
+</td>
+<td></td>
+<td></td>
+<td><nobr></nobr></td>
+<td>French</td>
+<td>21</td>
+<td><nobr><a href="/file.php?id=1973">22 MB</a></nobr></td>
+<td>cbz</td>
+<td><a data-toggle="tooltip" data-placement="bottom" data-html="true" title="libgen" href="/get.php?md5=331269a3642573b65caf60960debc3df"><span class="badge badge-primary">Libgen</span></a> <a data-toggle="tooltip" data-placement="bottom" data-html="true" title="anna's archive" href="https://en.annas-archive.gl/md5/331269a3642573b65caf60960debc3df?r=Ax2w6jC"><span class="badge badge-primary">Anna's arch</span></a> </td>
+</tr><tr>
+
+<td><b><a href="series.php?id=382973">Frankenstein, Agent of S. H. A. D. E.   </a><a data-toggle="tooltip" data-placement="right" data-html="true" title="Add/Edit : 2015-07-06/2022-08-21; ID: 1976<br>Frankenstein, Agent of S.H.A.D.E. #008 - The Spawn of Frankenstein" href="edition.php?id=142558812"><i> #8</i></a></b><br><a data-toggle="tooltip" data-placement="right" data-html="true" title="Add/Edit : 2015-07-06/2022-08-21; ID: 1976<br>Frankenstein, Agent of S.H.A.D.E. #008 - The Spawn of Frankenstein" href="edition.php?id=142558812">The Spawn of Frankenstein <i></i></a> 
+<nobr><span class="badge badge-primary"><a data-toggle="tooltip" data-placement="bottom" data-html="true" title="Comics issue">c</a></span> 
+<span class="badge badge-secondary"">c 1207870</span></nobr>
+<font size=1 color="gray"><br>Frankenstein, Agent of S.H.A.D.E. #008 - The Spawn of Frankenstein <br><b>1280x1972px 72dpi</b></font>
+</td>
+<td></td>
+<td></td>
+<td><nobr></nobr></td>
+<td>French</td>
+<td>22</td>
+<td><nobr><a href="/file.php?id=1976">22 MB</a></nobr></td>
+<td>cbz</td>
+<td><a data-toggle="tooltip" data-placement="bottom" data-html="true" title="libgen" href="/get.php?md5=0fefe957dd8ff242ef56ef91925e95d2"><span class="badge badge-primary">Libgen</span></a> <a data-toggle="tooltip" data-placement="bottom" data-html="true" title="anna's archive" href="https://en.annas-archive.gl/md5/0fefe957dd8ff242ef56ef91925e95d2?r=Ax2w6jC"><span class="badge badge-primary">Anna's arch</span></a> </td>
+</tr><tr>
+
+<td><b><a href="series.php?id=382973">Frankenstein, Agent of S. H. A. D. E.   </a><a data-toggle="tooltip" data-placement="right" data-html="true" title="Add/Edit : 2015-07-06/2022-08-21; ID: 1983<br>Frankenstein, Agent of S.H.A.D.E. #015 - King Frankenstein" href="edition.php?id=142558818"><i> #15</i></a></b><br><a data-toggle="tooltip" data-placement="right" data-html="true" title="Add/Edit : 2015-07-06/2022-08-21; ID: 1983<br>Frankenstein, Agent of S.H.A.D.E. #015 - King Frankenstein" href="edition.php?id=142558818">King Frankenstein <i></i></a> 
+<nobr><span class="badge badge-primary"><a data-toggle="tooltip" data-placement="bottom" data-html="true" title="Comics issue">c</a></span> 
+<span class="badge badge-secondary"">c 1207876</span></nobr>
+<font size=1 color="gray"><br>Frankenstein, Agent of S.H.A.D.E. #015 - King Frankenstein <br><b>1920x2951px 72dpi</b></font>
+</td>
+<td></td>
+<td></td>
+<td><nobr></nobr></td>
+<td>French</td>
+<td>22</td>
+<td><nobr><a href="/file.php?id=1983">31 MB</a></nobr></td>
+<td>cbz</td>
+<td><a data-toggle="tooltip" data-placement="bottom" data-html="true" title="libgen" href="/get.php?md5=469f2534d1c49640f622bb50450021ba"><span class="badge badge-primary">Libgen</span></a> <a data-toggle="tooltip" data-placement="bottom" data-html="true" title="anna's archive" href="https://en.annas-archive.gl/md5/469f2534d1c49640f622bb50450021ba?r=Ax2w6jC"><span class="badge badge-primary">Anna's arch</span></a> </td>
+</tr><tr>
+
+<td><b><a href="series.php?id=159815">Frankenstein   </a><a data-toggle="tooltip" data-placement="right" data-html="true" title="Add/Edit : 2015-07-30/2022-08-21; ID: 308099<br>Frankenstein 009" href="edition.php?id=142073462"><i> #9 1978-jan</i></a><br>Comics Pocket</b><br><a data-toggle="tooltip" data-placement="right" data-html="true" title="Add/Edit : 2015-07-30/2022-08-21; ID: 308099<br>Frankenstein 009" href="edition.php?id=142073462">L'émule de Frankenstein <i></i></a> 
+<nobr><span class="badge badge-primary"><a data-toggle="tooltip" data-placement="bottom" data-html="true" title="Comics issue">c</a></span> 
+<span class="badge badge-secondary"">c 1207854</span></nobr>
+<font size=1 color="gray"><br>Frankenstein 009 <br><b>1280x1970px 72dpi</b></font>
+</td>
+<td>{N&B}(Colourist); Perlin, Don Pérez, George Lieber, Larry Buckler, Rich(Designer); Janson, Klaus Buckler, Rich(Cover artist); Lieber, Larry Buckler, Rich Kraft, David Moench, Doug(Screenplay); Esposito, Mike McLaughlin, Frank Milgrom, Al Janson, Klaus Perlin, Don(Inker)</td>
+<td><a href="publisher.php?id=2280">Arédit</a></td>
+<td><nobr>1978 Janvier</nobr></td>
+<td>French</td>
+<td>22 / 130</td>
+<td><nobr><a href="/file.php?id=308099">20 MB</a></nobr></td>
+<td>cbr</td>
+<td><a data-toggle="tooltip" data-placement="bottom" data-html="true" title="libgen" href="/get.php?md5=fb1120ddd8fdbb99a8c394054429e0d9"><span class="badge badge-primary">Libgen</span></a> <a data-toggle="tooltip" data-placement="bottom" data-html="true" title="anna's archive" href="https://en.annas-archive.gl/md5/fb1120ddd8fdbb99a8c394054429e0d9?r=Ax2w6jC"><span class="badge badge-primary">Anna's arch</span></a> </td>
+</tr><tr>
+
+<td><b><a href="series.php?id=159815">Frankenstein   </a><a data-toggle="tooltip" data-placement="right" data-html="true" title="Add/Edit : 2015-08-01/2022-08-21; ID: 340865<br>[PF Fr] Frankenstein - 03 - octobre 1975" href="edition.php?id=142073457"><i> #3 1975-oct</i></a><br>Comics Pocket</b><br><a data-toggle="tooltip" data-placement="right" data-html="true" title="Add/Edit : 2015-08-01/2022-08-21; ID: 340865<br>[PF Fr] Frankenstein - 03 - octobre 1975" href="edition.php?id=142073457">Le dernier des Frankenstein <i></i></a> 
+<nobr><span class="badge badge-primary"><a data-toggle="tooltip" data-placement="bottom" data-html="true" title="Comics issue">c</a></span> 
+<span class="badge badge-secondary"">c 1207848</span></nobr>
+<font size=1 color="gray"><br>[PF Fr] Frankenstein - 03 - octobre 1975 <br><b>1600x2362px 72dpi</b></font>
+</td>
+<td>{N&B}(Colourist); Ploog, Mike Adams, Neal(Designer); Englehart, Steve Thomas, Roy Friedrich, Gary(Screenplay)</td>
+<td><a href="publisher.php?id=2280">Arédit</a></td>
+<td><nobr>1975 Octobre</nobr></td>
+<td>French</td>
+<td>164 / 162</td>
+<td><nobr><a href="/file.php?id=340865">62 MB</a></nobr></td>
+<td>cbr</td>
+<td><a data-toggle="tooltip" data-placement="bottom" data-html="true" title="libgen" href="/get.php?md5=0a18b3a820561126ed97e3d77fc04713"><span class="badge badge-primary">Libgen</span></a> <a data-toggle="tooltip" data-placement="bottom" data-html="true" title="anna's archive" href="https://en.annas-archive.gl/md5/0a18b3a820561126ed97e3d77fc04713?r=Ax2w6jC"><span class="badge badge-primary">Anna's arch</span></a> </td>
+</tr><tr>
+
+<td><b><a href="series.php?id=295923">Frankenstein, Agent of S.H.A.D.E.   </a><a data-toggle="tooltip" data-placement="right" data-html="true" title="Add/Edit : 2015-07-13/2021-06-18; ID: 1328575<br>Frankenstein, Agent Of SHADE (2011-) #008" href="edition.php?id=141984706"><i> #8 2012-jun</i></a><br>The New 52!</b><br><a data-toggle="tooltip" data-placement="right" data-html="true" title="Add/Edit : 2015-07-13/2021-06-18; ID: 1328575<br>Frankenstein, Agent Of SHADE (2011-) #008" href="edition.php?id=141984706">The Spawn of Frankenstein <i></i></a> 
+<nobr><span class="badge badge-primary"><a data-toggle="tooltip" data-placement="bottom" data-html="true" title="Comics issue">c</a></span> 
+<span class="badge badge-secondary"">c 114926</span></nobr>
+<font size=1 color="gray"><br>Frankenstein, Agent Of SHADE (2011-) #008 <br><b>1536x2048px 72dpi</b></font>
+</td>
+<td>Villarrubia, José(Colourist); Ponticelli, Alberto(Designer); Lemire, Jeff(Screenplay)</td>
+<td><a href="publisher.php?id=7556">DC Comics</a></td>
+<td><nobr>2012 June</nobr></td>
+<td>English</td>
+<td>21</td>
+<td><nobr><a href="/file.php?id=1328575">102 MB</a></nobr></td>
+<td>cbr</td>
+<td><a data-toggle="tooltip" data-placement="bottom" data-html="true" title="libgen" href="/get.php?md5=dcf4b68fd0e162b525670b4135474a9f"><span class="badge badge-primary">Libgen</span></a> <a data-toggle="tooltip" data-placement="bottom" data-html="true" title="anna's archive" href="https://en.annas-archive.gl/md5/dcf4b68fd0e162b525670b4135474a9f?r=Ax2w6jC"><span class="badge badge-primary">Anna's arch</span></a> </td>
+</tr><tr>
+
+<td><b><a href="series.php?id=295923">Frankenstein, Agent of S.H.A.D.E.   </a><a data-toggle="tooltip" data-placement="right" data-html="true" title="Add/Edit : 2015-07-06/2021-06-18; ID: 1328576<br>Frankenstein - Agent of S.H.A.D.E. 008 (2012) (Megan-Empire)" href="edition.php?id=141984706"><i> #8 2012-jun</i></a><br>The New 52!</b><br><a data-toggle="tooltip" data-placement="right" data-html="true" title="Add/Edit : 2015-07-06/2021-06-18; ID: 1328576<br>Frankenstein - Agent of S.H.A.D.E. 008 (2012) (Megan-Empire)" href="edition.php?id=141984706">The Spawn of Frankenstein <i></i></a> 
+<nobr><span class="badge badge-primary"><a data-toggle="tooltip" data-placement="bottom" data-html="true" title="Comics issue">c</a></span> 
+<span class="badge badge-secondary"">c 114927</span></nobr>
+<font size=1 color="gray"><br>Frankenstein - Agent of S.H.A.D.E. 008 (2012) (Megan-Empire) <br><b>1920x2951px 72dpi</b></font>
+</td>
+<td>Villarrubia, José(Colourist); Ponticelli, Alberto(Designer); Lemire, Jeff(Screenplay)</td>
+<td><a href="publisher.php?id=7556">DC Comics</a></td>
+<td><nobr>2012 June</nobr></td>
+<td>English</td>
+<td>22</td>
+<td><nobr><a href="/file.php?id=1328576">43 MB</a></nobr></td>
+<td>cbr</td>
+<td><a data-toggle="tooltip" data-placement="bottom" data-html="true" title="libgen" href="/get.php?md5=c5178e8978975c8cc650875acf539a13"><span class="badge badge-primary">Libgen</span></a> <a data-toggle="tooltip" data-placement="bottom" data-html="true" title="anna's archive" href="https://en.annas-archive.gl/md5/c5178e8978975c8cc650875acf539a13?r=Ax2w6jC"><span class="badge badge-primary">Anna's arch</span></a> </td>
+</tr><tr>
+
+<td><b><a href="series.php?id=295923">Frankenstein, Agent of S.H.A.D.E.   </a><a data-toggle="tooltip" data-placement="right" data-html="true" title="Add/Edit : 2015-07-08/2021-06-18; ID: 1328577<br>Frankenstein, Agent of S.H.A.D.E. 08 (2012) (Minutemen-ThosTew)" href="edition.php?id=141984706"><i> #8 2012-jun</i></a><br>The New 52!</b><br><a data-toggle="tooltip" data-placement="right" data-html="true" title="Add/Edit : 2015-07-08/2021-06-18; ID: 1328577<br>Frankenstein, Agent of S.H.A.D.E. 08 (2012) (Minutemen-ThosTew)" href="edition.php?id=141984706">The Spawn of Frankenstein <i></i></a> 
+<nobr><span class="badge badge-primary"><a data-toggle="tooltip" data-placement="bottom" data-html="true" title="Comics issue">c</a></span> 
+<span class="badge badge-secondary"">c 114928</span></nobr>
+<font size=1 color="gray"><br>Frankenstein, Agent of S.H.A.D.E. 08 (2012) (Minutemen-ThosTew) <br><b>1440x2214px 100dpi</b></font>
+</td>
+<td>Villarrubia, José(Colourist); Ponticelli, Alberto(Designer); Lemire, Jeff(Screenplay)</td>
+<td><a href="publisher.php?id=7556">DC Comics</a></td>
+<td><nobr>2012 June</nobr></td>
+<td>English</td>
+<td>23</td>
+<td><nobr><a href="/file.php?id=1328577">33 MB</a></nobr></td>
+<td>cbz</td>
+<td><a data-toggle="tooltip" data-placement="bottom" data-html="true" title="libgen" href="/get.php?md5=11d1a5881fb13b6f110e5a705cc8ed39"><span class="badge badge-primary">Libgen</span></a> <a data-toggle="tooltip" data-placement="bottom" data-html="true" title="anna's archive" href="https://en.annas-archive.gl/md5/11d1a5881fb13b6f110e5a705cc8ed39?r=Ax2w6jC"><span class="badge badge-primary">Anna's arch</span></a> </td>
+</tr><tr>
+
+<td><b><a href="series.php?id=295923">Frankenstein, Agent of S.H.A.D.E.   </a><a data-toggle="tooltip" data-placement="right" data-html="true" title="Add/Edit : 2015-07-06/2021-06-18; ID: 1328597<br>Frankenstein - Agent of S.H.A.D.E. 015 (2013) (Megan-Empire)" href="edition.php?id=141984713"><i> #15 2013-feb</i></a><br>The New 52!</b><br><a data-toggle="tooltip" data-placement="right" data-html="true" title="Add/Edit : 2015-07-06/2021-06-18; ID: 1328597<br>Frankenstein - Agent of S.H.A.D.E. 015 (2013) (Megan-Empire)" href="edition.php?id=141984713">King Frankenstein <i></i></a> 
+<nobr><span class="badge badge-primary"><a data-toggle="tooltip" data-placement="bottom" data-html="true" title="Comics issue">c</a></span> 
+<span class="badge badge-secondary"">c 114948</span></nobr>
+<font size=1 color="gray"><br>Frankenstein - Agent of S.H.A.D.E. 015 (2013) (Megan-Empire) <br><b>1920x2951px 72dpi</b></font>
+</td>
+<td>Kalisz, John(Colourist); Ponticelli, Alberto(Designer); Kindt, Matt(Screenplay)</td>
+<td><a href="publisher.php?id=7556">DC Comics</a></td>
+<td><nobr>2013 February</nobr></td>
+<td>English</td>
+<td>22</td>
+<td><nobr><a href="/file.php?id=1328597">38 MB</a></nobr></td>
+<td>cbr</td>
+<td><a data-toggle="tooltip" data-placement="bottom" data-html="true" title="libgen" href="/get.php?md5=c726f353dd7009bed780234f7985fab8"><span class="badge badge-primary">Libgen</span></a> <a data-toggle="tooltip" data-placement="bottom" data-html="true" title="anna's archive" href="https://en.annas-archive.gl/md5/c726f353dd7009bed780234f7985fab8?r=Ax2w6jC"><span class="badge badge-primary">Anna's arch</span></a> </td>
+</tr><tr>
+
+<td><b><a href="series.php?id=295923">Frankenstein, Agent of S.H.A.D.E.   </a><a data-toggle="tooltip" data-placement="right" data-html="true" title="Add/Edit : 2015-07-27/2021-06-18; ID: 1669757<br>Frankenstein Agent of S.H.A.D.E. 008 (2012) (Digital) (Zone-Empire)" href="edition.php?id=141984706"><i> #8 2012-jun</i></a><br>The New 52!</b><br><a data-toggle="tooltip" data-placement="right" data-html="true" title="Add/Edit : 2015-07-27/2021-06-18; ID: 1669757<br>Frankenstein Agent of S.H.A.D.E. 008 (2012) (Digital) (Zone-Empire)" href="edition.php?id=141984706">The Spawn of Frankenstein <i></i></a> 
+<nobr><span class="badge badge-primary"><a data-toggle="tooltip" data-placement="bottom" data-html="true" title="Comics issue">c</a></span> 
+<span class="badge badge-secondary"">c 456109</span></nobr>
+<font size=1 color="gray"><br>Frankenstein Agent of S.H.A.D.E. 008 (2012) (Digital) (Zone-Empire) <br><b>1280x1972px 72dpi</b></font>
+</td>
+<td>Villarrubia, José(Colourist); Ponticelli, Alberto(Designer); Lemire, Jeff(Screenplay)</td>
+<td><a href="publisher.php?id=7556">DC Comics</a></td>
+<td><nobr>2012 June</nobr></td>
+<td>English</td>
+<td>23</td>
+<td><nobr><a href="/file.php?id=1669757">20 MB</a></nobr></td>
+<td>cbr</td>
+<td><a data-toggle="tooltip" data-placement="bottom" data-html="true" title="libgen" href="/get.php?md5=03a9f737bc4cd26a40ed3831cd7f55d2"><span class="badge badge-primary">Libgen</span></a> <a data-toggle="tooltip" data-placement="bottom" data-html="true" title="anna's archive" href="https://en.annas-archive.gl/md5/03a9f737bc4cd26a40ed3831cd7f55d2?r=Ax2w6jC"><span class="badge badge-primary">Anna's arch</span></a> </td>
+</tr><tr>
+
+<td><b><a href="series.php?id=295923">Frankenstein, Agent of S.H.A.D.E.   </a><a data-toggle="tooltip" data-placement="right" data-html="true" title="Add/Edit : 2018-02-23/2021-06-18; ID: 1669759<br>Frankenstein - Agent of S.H.A.D.E. 15" href="edition.php?id=141984713"><i> #15 2013-feb</i></a><br>The New 52!</b><br><a data-toggle="tooltip" data-placement="right" data-html="true" title="Add/Edit : 2018-02-23/2021-06-18; ID: 1669759<br>Frankenstein - Agent of S.H.A.D.E. 15" href="edition.php?id=141984713">King Frankenstein <i></i></a> 
+<nobr><span class="badge badge-primary"><a data-toggle="tooltip" data-placement="bottom" data-html="true" title="Comics issue">c</a></span> 
+<span class="badge badge-secondary"">c 456111</span></nobr>
+<font size=1 color="gray"><br>Frankenstein - Agent of S.H.A.D.E. 15 <br><b>1920x2951px 72dpi</b></font>
+</td>
+<td>Kalisz, John(Colourist); Ponticelli, Alberto(Designer); Kindt, Matt(Screenplay)</td>
+<td><a href="publisher.php?id=7556">DC Comics</a></td>
+<td><nobr>2013 February</nobr></td>
+<td>English</td>
+<td>21</td>
+<td><nobr><a href="/file.php?id=1669759">37 MB</a></nobr></td>
+<td>cbr</td>
+<td><a data-toggle="tooltip" data-placement="bottom" data-html="true" title="libgen" href="/get.php?md5=4631e4e39d89130aadf91978541e38a8"><span class="badge badge-primary">Libgen</span></a> <a data-toggle="tooltip" data-placement="bottom" data-html="true" title="anna's archive" href="https://en.annas-archive.gl/md5/4631e4e39d89130aadf91978541e38a8?r=Ax2w6jC"><span class="badge badge-primary">Anna's arch</span></a> </td>
+</tr><tr>
+
+<td><b><a href="series.php?id=125360">Frankenstein  2 </a><a data-toggle="tooltip" data-placement="right" data-html="true" title="Add/Edit : 2015-07-21/2021-06-18; ID: 1748547<br>Frankenstein Comics 32i [Prize] (1954) (Cover and 2 Stories)" href="edition.php?id=156267"><i> #32 1954-aug 1</i></a></b><br><a data-toggle="tooltip" data-placement="right" data-html="true" title="Add/Edit : 2015-07-21/2021-06-18; ID: 1748547<br>Frankenstein Comics 32i [Prize] (1954) (Cover and 2 Stories)" href="edition.php?id=156267">The Monster of Frankenstein <i></i></a> 
+<nobr><span class="badge badge-primary"><a data-toggle="tooltip" data-placement="bottom" data-html="true" title="Comics issue">c</a></span> 
+<span class="badge badge-secondary"">c 534899</span></nobr>
+<font size=1 color="gray"><br>Frankenstein Comics 32i [Prize] (1954) (Cover and 2 Stories) <br><b>1256x1828px 200dpi</b></font>
+</td>
+<td>Dick Briefer (artist, writer)</td>
+<td><a href="publisher.php?id=41392">Feature Publications</a>; <a href="publisher.php?id=42909">Prize Publications</a></td>
+<td><nobr>1954 August 1</nobr></td>
+<td>English</td>
+<td>20</td>
+<td><nobr><a href="/file.php?id=1748547">25 MB</a></nobr></td>
+<td>cbr</td>
+<td><a data-toggle="tooltip" data-placement="bottom" data-html="true" title="libgen" href="/get.php?md5=2f4d86d83681336837ba77340069862e"><span class="badge badge-primary">Libgen</span></a> <a data-toggle="tooltip" data-placement="bottom" data-html="true" title="anna's archive" href="https://en.annas-archive.gl/md5/2f4d86d83681336837ba77340069862e?r=Ax2w6jC"><span class="badge badge-primary">Anna's arch</span></a> </td>
+</tr><tr>
+
+<td><b><a href="series.php?id=125360">Frankenstein  2 </a><a data-toggle="tooltip" data-placement="right" data-html="true" title="Add/Edit : 2016-12-08/2021-06-18; ID: 1748550<br>Frankenstein 32" href="edition.php?id=156267"><i> #32 1954-aug 1</i></a></b><br><a data-toggle="tooltip" data-placement="right" data-html="true" title="Add/Edit : 2016-12-08/2021-06-18; ID: 1748550<br>Frankenstein 32" href="edition.php?id=156267">The Monster of Frankenstein <i></i></a> 
+<nobr><span class="badge badge-primary"><a data-toggle="tooltip" data-placement="bottom" data-html="true" title="Comics issue">c</a></span> 
+<span class="badge badge-secondary"">c 534902</span></nobr>
+<font size=1 color="gray"><br>Frankenstein 32 <br><b>1299x1875px 200dpi</b></font>
+</td>
+<td>Dick Briefer (artist, writer)</td>
+<td><a href="publisher.php?id=41392">Feature Publications</a>; <a href="publisher.php?id=42909">Prize Publications</a></td>
+<td><nobr>1954 August 1</nobr></td>
+<td>English</td>
+<td>20</td>
+<td><nobr><a href="/file.php?id=1748550">4 MB</a></nobr></td>
+<td>cbr</td>
+<td><a data-toggle="tooltip" data-placement="bottom" data-html="true" title="libgen" href="/get.php?md5=822f24457971aaa1eefe06274868794c"><span class="badge badge-primary">Libgen</span></a> <a data-toggle="tooltip" data-placement="bottom" data-html="true" title="anna's archive" href="https://en.annas-archive.gl/md5/822f24457971aaa1eefe06274868794c?r=Ax2w6jC"><span class="badge badge-primary">Anna's arch</span></a> </td>
+</tr><tr>
+
+<td><b><a href="series.php?id=139407">Return of the Monsters: Phantom Detective vs. Frankenstein   </a><a data-toggle="tooltip" data-placement="right" data-html="true" title="Add/Edit : 2015-07-14/2021-06-18; ID: 1855703<br>Return Of The Monsters Phantom Detective Vs. Frankenstein(c2c)(2012)(Re-em-DCP)" href="edition.php?id=213980"><i> #1 2012-feb 15</i></a></b><br><a data-toggle="tooltip" data-placement="right" data-html="true" title="Add/Edit : 2015-07-14/2021-06-18; ID: 1855703<br>Return Of The Monsters Phantom Detective Vs. Frankenstein(c2c)(2012)(Re-em-DCP)" href="edition.php?id=213980">Phantom Detective vs Frankenstein <i></i></a> 
+<nobr><span class="badge badge-primary"><a data-toggle="tooltip" data-placement="bottom" data-html="true" title="Comics issue">c</a></span> 
+<span class="badge badge-secondary"">c 642055</span></nobr>
+<font size=1 color="gray"><br>Return Of The Monsters Phantom Detective Vs. Frankenstein(c2c)(2012)(Re-em-DCP) <br><b>1440x2254px 96dpi</b></font>
+</td>
+<td>Aaron Shaps (writer), Dan Brereton (cover), E.T. Dollman (letterer), Howard Hopkins (editor), Jay Piscopo (artist),<input type="checkbox" id="1855703" class="taghide"/><label for="1855703" ><b>[...]</b></label><div id="1855703"> Joe Gentile (editor), Matthew Baugh (editor)</div></td>
+<td><a href="publisher.php?id=18886">Moonstone</a></td>
+<td><nobr>2012 February 15</nobr></td>
+<td>English</td>
+<td>40</td>
+<td><nobr><a href="/file.php?id=1855703">33 MB</a></nobr></td>
+<td>cbr</td>
+<td><a data-toggle="tooltip" data-placement="bottom" data-html="true" title="libgen" href="/get.php?md5=15c4f7ea9a3e39178ec71c5d9c72eeeb"><span class="badge badge-primary">Libgen</span></a> <a data-toggle="tooltip" data-placement="bottom" data-html="true" title="anna's archive" href="https://en.annas-archive.gl/md5/15c4f7ea9a3e39178ec71c5d9c72eeeb?r=Ax2w6jC"><span class="badge badge-primary">Anna's arch</span></a> </td>
+</tr><tr>
+
+<td><b><a href="series.php?id=140320">Sherlock Frankenstein and the Legion of Evil   </a><a data-toggle="tooltip" data-placement="right" data-html="true" title="Add/Edit : 2018-02-19/2021-06-18; ID: 1861427<br>Sherlock Frankenstein and the Legion of Evil 001 (2017) (digital) (Son of Ultron-Empire)" href="edition.php?id=217183"><i> #1 2017-oct</i></a></b><br><a data-toggle="tooltip" data-placement="right" data-html="true" title="Add/Edit : 2018-02-19/2021-06-18; ID: 1861427<br>Sherlock Frankenstein and the Legion of Evil 001 (2017) (digital) (Son of Ultron-Empire)" href="edition.php?id=217183">Whatever Happened To Sherlock Frankenstein? <i></i></a> 
+<nobr><span class="badge badge-primary"><a data-toggle="tooltip" data-placement="bottom" data-html="true" title="Comics issue">c</a></span> 
+<span class="badge badge-secondary"">c 647779</span></nobr>
+<font size=1 color="gray"><br>Sherlock Frankenstein and the Legion of Evil 001 (2017) (digital) (Son of Ultron-Empire) <br><b>1988x3056px 72dpi</b></font>
+</td>
+<td>Cardner Clark (editor), Christina McKenzie (other), Daniel Chabon (editor), Daniel Warren Johnson (cover),<input type="checkbox" id="1861427" class="taghide"/><label for="1861427" ><b>[...]</b></label><div id="1861427"> Dave Stewart (colorist, cover), David Rubin (artist, colorist, cover, letterer), Ethan Kimberling (other), Jeff Lemire (writer), Kike J. Diaz (colorist), Laura Allred (cover), Mike Allred (cover), Mike Mignola (cover)</div></td>
+<td><a href="publisher.php?id=41013">Dark Horse Comics</a></td>
+<td><nobr>2017 October</nobr></td>
+<td>English</td>
+<td>23</td>
+<td><nobr><a href="/file.php?id=1861427">124 MB</a></nobr></td>
+<td>cbr</td>
+<td><a data-toggle="tooltip" data-placement="bottom" data-html="true" title="libgen" href="/get.php?md5=5ad97da6b83ff077977d3cd2cb041e89"><span class="badge badge-primary">Libgen</span></a> <a data-toggle="tooltip" data-placement="bottom" data-html="true" title="anna's archive" href="https://en.annas-archive.gl/md5/5ad97da6b83ff077977d3cd2cb041e89?r=Ax2w6jC"><span class="badge badge-primary">Anna's arch</span></a> </td>
+</tr><tr>
+
+<td><b><a href="series.php?id=140320">Sherlock Frankenstein and the Legion of Evil   </a><a data-toggle="tooltip" data-placement="right" data-html="true" title="Add/Edit : 2018-02-26/2022-01-20; ID: 1861430<br>Black Hammer - Universe - Sherlock Frankenstein and the Legion of Evil - 004 (2018) (digital) (Son of Ultron-Empire)" href="edition.php?id=217186"><i> #4 2018-jan</i></a></b><br><a data-toggle="tooltip" data-placement="right" data-html="true" title="Add/Edit : 2018-02-26/2022-01-20; ID: 1861430<br>Black Hammer - Universe - Sherlock Frankenstein and the Legion of Evil - 004 (2018) (digital) (Son of Ultron-Empire)" href="edition.php?id=217186">The Undying Love of Sherlock Frankenstein <i></i></a> 
+<nobr><span class="badge badge-primary"><a data-toggle="tooltip" data-placement="bottom" data-html="true" title="Comics issue">c</a></span> 
+<span class="badge badge-secondary"">c 647782</span></nobr>
+<font size=1 color="gray"><br>Black Hammer - Universe - Sherlock Frankenstein and the Legion of Evil - 004 (2018) (digital) (Son of Ultron-Empire) <br><b>3976x3056px 72dpi</b></font>
+</td>
+<td>Brett Israel (editor, other), Cardner Clark (editor, other), Christina McKenzie (other), Daniel Chabon (editor),<input type="checkbox" id="1861430" class="taghide"/><label for="1861430" ><b>[...]</b></label><div id="1861430"> David Rubin (artist, colorist, cover, letterer), Ethan Kimberling (other), Jeff Lemire (cover, writer), Kike J. Diaz (other)</div></td>
+<td><a href="publisher.php?id=41013">Dark Horse Comics</a></td>
+<td><nobr>2018 January</nobr></td>
+<td>English</td>
+<td>23</td>
+<td><nobr><a href="/file.php?id=1861430">132 MB</a></nobr></td>
+<td>cbr</td>
+<td><a data-toggle="tooltip" data-placement="bottom" data-html="true" title="libgen" href="/get.php?md5=c5f09233e2849ba2d1641871832b5c29"><span class="badge badge-primary">Libgen</span></a> <a data-toggle="tooltip" data-placement="bottom" data-html="true" title="anna's archive" href="https://en.annas-archive.gl/md5/c5f09233e2849ba2d1641871832b5c29?r=Ax2w6jC"><span class="badge badge-primary">Anna's arch</span></a> </td>
+</tr><tr>
+
+<td><b><a href="series.php?id=139407">Return of the Monsters: Phantom Detective vs. Frankenstein   </a><a data-toggle="tooltip" data-placement="right" data-html="true" title="Add/Edit : 2019-01-21/2021-06-18; ID: 2044555<br>Return of the Monsters - Phantom Detective Vs. Frankenstein" href="edition.php?id=213980"><i> #1 2012-feb 15</i></a></b><br><a data-toggle="tooltip" data-placement="right" data-html="true" title="Add/Edit : 2019-01-21/2021-06-18; ID: 2044555<br>Return of the Monsters - Phantom Detective Vs. Frankenstein" href="edition.php?id=213980">Phantom Detective vs Frankenstein <i></i></a> 
+<nobr><span class="badge badge-primary"><a data-toggle="tooltip" data-placement="bottom" data-html="true" title="Comics issue">c</a></span> 
+<span class="badge badge-secondary"">c 830907</span></nobr>
+<font size=1 color="gray"><br>Return of the Monsters - Phantom Detective Vs. Frankenstein <br><b>1440x2254px 96dpi</b></font>
+</td>
+<td>Aaron Shaps (writer), Dan Brereton (cover), E.T. Dollman (letterer), Howard Hopkins (editor), Jay Piscopo (artist),<input type="checkbox" id="2044555" class="taghide"/><label for="2044555" ><b>[...]</b></label><div id="2044555"> Joe Gentile (editor), Matthew Baugh (editor)</div></td>
+<td><a href="publisher.php?id=18886">Moonstone</a></td>
+<td><nobr>2012 February 15</nobr></td>
+<td>English</td>
+<td>39</td>
+<td><nobr><a href="/file.php?id=2044555">33 MB</a></nobr></td>
+<td>cbr</td>
+<td><a data-toggle="tooltip" data-placement="bottom" data-html="true" title="libgen" href="/get.php?md5=05220bea5aae73dac13952a3871866fc"><span class="badge badge-primary">Libgen</span></a> <a data-toggle="tooltip" data-placement="bottom" data-html="true" title="anna's archive" href="https://en.annas-archive.gl/md5/05220bea5aae73dac13952a3871866fc?r=Ax2w6jC"><span class="badge badge-primary">Anna's arch</span></a> </td>
+</tr><tr>
+
+<td><b><a href="series.php?id=155498">Le Monstre de Frankenstein   </a><a data-toggle="tooltip" data-placement="right" data-html="true" title="Add/Edit : 2015-07-30/2021-06-18; ID: 2086112<br>Monstre De Frankenstein - Edition Heritage - 010" href="edition.php?id=301560"><i> #10 1974-sep</i></a></b><br><a data-toggle="tooltip" data-placement="right" data-html="true" title="Add/Edit : 2015-07-30/2021-06-18; ID: 2086112<br>Monstre De Frankenstein - Edition Heritage - 010" href="edition.php?id=301560">Le dernier Frankenstein! <i></i></a> 
+<nobr><span class="badge badge-primary"><a data-toggle="tooltip" data-placement="bottom" data-html="true" title="Comics issue">c</a></span> 
+<span class="badge badge-secondary"">c 872464</span></nobr>
+<font size=1 color="gray"><br>Monstre De Frankenstein - Edition Heritage - 010 <br><b>2014x2892px 300dpi</b></font>
+</td>
+<td>Friedrich, Gary (sc.);Buscema, John (des.);{N&B} (col.);</td>
+<td><a href="publisher.php?id=41754">Editions Héritage</a></td>
+<td><nobr>1974 Septembre</nobr></td>
+<td>French</td>
+<td>34</td>
+<td><nobr><a href="/file.php?id=2086112">27 MB</a></nobr></td>
+<td>cbr</td>
+<td><a data-toggle="tooltip" data-placement="bottom" data-html="true" title="libgen" href="/get.php?md5=af37b69bb553b111525b9ff2cca28572"><span class="badge badge-primary">Libgen</span></a> <a data-toggle="tooltip" data-placement="bottom" data-html="true" title="anna's archive" href="https://en.annas-archive.gl/md5/af37b69bb553b111525b9ff2cca28572?r=Ax2w6jC"><span class="badge badge-primary">Anna's arch</span></a> </td>
+</tr><tr>
+
+<td><b><a href="series.php?id=155498">Le Monstre de Frankenstein   </a><a data-toggle="tooltip" data-placement="right" data-html="true" title="Add/Edit : 2015-07-30/2021-06-18; ID: 2086741<br>[Comics Fr] Monstre De Frankenstein - Edition Heritage - 001" href="edition.php?id=301561"><i> #1 1973-feb</i></a></b><br><a data-toggle="tooltip" data-placement="right" data-html="true" title="Add/Edit : 2015-07-30/2021-06-18; ID: 2086741<br>[Comics Fr] Monstre De Frankenstein - Edition Heritage - 001" href="edition.php?id=301561">Frankenstein! <i></i></a> 
+<nobr><span class="badge badge-primary"><a data-toggle="tooltip" data-placement="bottom" data-html="true" title="Comics issue">c</a></span> 
+<span class="badge badge-secondary"">c 873093</span></nobr>
+<font size=1 color="gray"><br>[Comics Fr] Monstre De Frankenstein - Edition Heritage - 001 <br><b>1080x1601px 72dpi</b></font>
+</td>
+<td>Friedrich, Gary (sc.);Ploog, Mike (des.);{N&B} (col.);</td>
+<td><a href="publisher.php?id=41754">Editions Héritage</a></td>
+<td><nobr>1973 Février</nobr></td>
+<td>French</td>
+<td>37</td>
+<td><nobr><a href="/file.php?id=2086741">19 MB</a></nobr></td>
+<td>cbr</td>
+<td><a data-toggle="tooltip" data-placement="bottom" data-html="true" title="libgen" href="/get.php?md5=e37c574c570e32905efad9c20fb10cb9"><span class="badge badge-primary">Libgen</span></a> <a data-toggle="tooltip" data-placement="bottom" data-html="true" title="anna's archive" href="https://en.annas-archive.gl/md5/e37c574c570e32905efad9c20fb10cb9?r=Ax2w6jC"><span class="badge badge-primary">Anna's arch</span></a> </td>
+</tr><tr>
+
+<td><b><a href="series.php?id=155498">Le Monstre de Frankenstein   </a><a data-toggle="tooltip" data-placement="right" data-html="true" title="Add/Edit : 2015-07-30/2021-06-18; ID: 2114942<br>Monstre De Frankenstein - Edition Heritage - 006" href="edition.php?id=301564"><i> #6 1973-dec</i></a></b><br><a data-toggle="tooltip" data-placement="right" data-html="true" title="Add/Edit : 2015-07-30/2021-06-18; ID: 2114942<br>Monstre De Frankenstein - Edition Heritage - 006" href="edition.php?id=301564">La recherche du dernier Frankenstein! <i></i></a> 
+<nobr><span class="badge badge-primary"><a data-toggle="tooltip" data-placement="bottom" data-html="true" title="Comics issue">c</a></span> 
+<span class="badge badge-secondary"">c 901294</span></nobr>
+<font size=1 color="gray"><br>Monstre De Frankenstein - Edition Heritage - 006 <br><b>1955x2896px 300dpi</b></font>
+</td>
+<td>Friedrich, Gary (sc.);Ploog, Mike (des.);{N&B} (col.);</td>
+<td><a href="publisher.php?id=41754">Editions Héritage</a></td>
+<td><nobr>1973 Décembre</nobr></td>
+<td>French</td>
+<td>34</td>
+<td><nobr><a href="/file.php?id=2114942">27 MB</a></nobr></td>
+<td>cbr</td>
+<td><a data-toggle="tooltip" data-placement="bottom" data-html="true" title="libgen" href="/get.php?md5=e4923bb82eadf8291edf5c29c8ee99c6"><span class="badge badge-primary">Libgen</span></a> <a data-toggle="tooltip" data-placement="bottom" data-html="true" title="anna's archive" href="https://en.annas-archive.gl/md5/e4923bb82eadf8291edf5c29c8ee99c6?r=Ax2w6jC"><span class="badge badge-primary">Anna's arch</span></a> </td>
+</tr><tr>
+
+<td><b><a href="series.php?id=588537">Capitão Mistério Apresenta Frankenstein   </a><a data-toggle="tooltip" data-placement="right" data-html="true" title="Add/Edit : 2025-06-02/2025-06-02; ID: 108163634<br>Frankenstein 1 bloch brasil" href="edition.php?id=151257677"><i> #1 1977-jan</i></a></b><br><a data-toggle="tooltip" data-placement="right" data-html="true" title="Add/Edit : 2025-06-02/2025-06-02; ID: 108163634<br>Frankenstein 1 bloch brasil" href="edition.php?id=151257677">Capitão Mistério Apresenta Frankenstein 1 <i></i></a> 
+<nobr><span class="badge badge-primary"><a data-toggle="tooltip" data-placement="bottom" data-html="true" title="Comics issue">c</a></span> 
+<span class="badge badge-secondary"">c 2880621</span></nobr>
+<font size=1 color="gray"><br>Frankenstein 1 bloch brasil <br><b> </b></font>
+</td>
+<td></td>
+<td><a href="publisher.php?id=8835">Edições Bloch</a></td>
+<td><nobr>1977 Janeiro</nobr></td>
+<td>Portuguese</td>
+<td>68</td>
+<td><nobr><a href="/file.php?id=108163634">74 MB</a></nobr></td>
+<td>rar</td>
+<td><a data-toggle="tooltip" data-placement="bottom" data-html="true" title="libgen" href="/get.php?md5=8eebee04b3c8605241330405c700a3ee"><span class="badge badge-primary">Libgen</span></a> <a data-toggle="tooltip" data-placement="bottom" data-html="true" title="anna's archive" href="https://en.annas-archive.gl/md5/8eebee04b3c8605241330405c700a3ee?r=Ax2w6jC"><span class="badge badge-primary">Anna's arch</span></a> </td>
+</tr><tr>
+
+<td><a data-toggle="tooltip" data-placement="right" data-html="true" title="Add/Edit : 2022-03-07/2022-03-07; ID: 96777808<br>Frankenstein_Lost Souls_A Novel - Dean Koontz" href="edition.php?id=140746474">Frankenstein: Lost Souls: A Novel <i></i></a><br><a data-toggle="tooltip" data-placement="right" data-html="true" title="Add/Edit : 2022-03-07/2022-03-07; ID: 96777808<br>Frankenstein_Lost Souls_A Novel - Dean Koontz" href="edition.php?id=140746474"><i><font color="green"> 055380801X; 0553907670; 9780553808018; 9780553907674</font></a></i> 
+<nobr><span class="badge badge-primary"><a data-toggle="tooltip" data-placement="bottom" data-html="true" title="Book">b</a></span> 
+<span class="badge badge-secondary"">f 2775304</span></nobr>
+
+</td>
+<td>(Fictitious character) Frankenstein's Monster;Frankenstein, Victor;Koontz, Dean Ray</td>
+<td>Random House Publishing Group; Bantam Books</td>
+<td><nobr>2010</nobr></td>
+<td>English</td>
+<td>0 / 350 pages : dust cover ; 25 cm</td>
+<td><nobr><a href="/file.php?id=96777808">1 MB</a></nobr></td>
+<td>epub</td>
+<td><a data-toggle="tooltip" data-placement="bottom" data-html="true" title="libgen" href="/ads.php?md5=2109d0f679002ea9e998de6a7c6b0d2c"><span class="badge badge-primary">1</span></a> <a data-toggle="tooltip" data-placement="bottom" data-html="true" title="Randombook" href="https://randombook.org/book/2109d0f679002ea9e998de6a7c6b0d2c?utm_source=libgen.li"><span class="badge badge-primary">2</span></a> <a data-toggle="tooltip" data-placement="bottom" data-html="true" title="anna's archive" href="https://en.annas-archive.gl/md5/2109d0f679002ea9e998de6a7c6b0d2c?r=Ax2w6jC"><span class="badge badge-primary">3</span></a> <a data-toggle="tooltip" data-placement="bottom" data-html="true" title="libgen.pw" href="https://libgen.pw/book/2109d0f679002ea9e998de6a7c6b0d2c?utm_source=libgen.li"><span class="badge badge-primary">4</span></a> <a data-toggle="tooltip" data-placement="bottom" data-html="true" title="libgen.me" href="https://libgen.me/book/2109d0f679002ea9e998de6a7c6b0d2c?utm_source=libgen.li"><span class="badge badge-primary">5</span></a> </td>
+</tr><tr>
+
+<td><a data-toggle="tooltip" data-placement="right" data-html="true" title="Add/Edit : 2022-03-07/2026-06-12; ID: 96786704<br>Brian W. Aldiss - Frankenstein Unbound # (v5.0)" href="edition.php?id=140755370">Frankenstein Unbound <i></i></a><br><a data-toggle="tooltip" data-placement="right" data-html="true" title="Add/Edit : 2022-03-07/2026-06-12; ID: 96786704<br>Brian W. Aldiss - Frankenstein Unbound # (v5.0)" href="edition.php?id=140755370"><i><font color="green"> 1504010361; 9781504010368</font></a></i> 
+<nobr><span class="badge badge-primary"><a data-toggle="tooltip" data-placement="bottom" data-html="true" title="Book">b</a></span> 
+<span class="badge badge-secondary"">f 2784200</span></nobr>
+
+</td>
+<td>Aldiss, Brian W.;(Fictitious character) Frankenstein's Monster;Frankenstein, Victor</td>
+<td>Open Road Media Sci-Fi & Fantasy</td>
+<td><nobr>2015</nobr></td>
+<td>English</td>
+<td>0</td>
+<td><nobr><a href="/file.php?id=96786704">446 kB</a></nobr></td>
+<td>azw3</td>
+<td><a data-toggle="tooltip" data-placement="bottom" data-html="true" title="libgen" href="/ads.php?md5=7f9accdf4e28ef7d201df9b601e2a8c3"><span class="badge badge-primary">1</span></a> <a data-toggle="tooltip" data-placement="bottom" data-html="true" title="Randombook" href="https://randombook.org/book/7f9accdf4e28ef7d201df9b601e2a8c3?utm_source=libgen.li"><span class="badge badge-primary">2</span></a> <a data-toggle="tooltip" data-placement="bottom" data-html="true" title="anna's archive" href="https://en.annas-archive.gl/md5/7f9accdf4e28ef7d201df9b601e2a8c3?r=Ax2w6jC"><span class="badge badge-primary">3</span></a> <a data-toggle="tooltip" data-placement="bottom" data-html="true" title="libgen.pw" href="https://libgen.pw/book/7f9accdf4e28ef7d201df9b601e2a8c3?utm_source=libgen.li"><span class="badge badge-primary">4</span></a> <a data-toggle="tooltip" data-placement="bottom" data-html="true" title="libgen.me" href="https://libgen.me/book/7f9accdf4e28ef7d201df9b601e2a8c3?utm_source=libgen.li"><span class="badge badge-primary">5</span></a> </td>
+</tr><tr>
+
+<td><b>Devil's advocates</b><br><a data-toggle="tooltip" data-placement="right" data-html="true" title="Add/Edit : 2020-07-26/2020-07-27; ID: 93554259<br>The Curse of Frankenstein - Marcus K. Harmes" href="edition.php?id=138351233">The curse of Frankenstein <i></i></a><br><a data-toggle="tooltip" data-placement="right" data-html="true" title="Add/Edit : 2020-07-26/2020-07-27; ID: 93554259<br>The Curse of Frankenstein - Marcus K. Harmes" href="edition.php?id=138351233"><i><font color="green"> 1906733856; 9781906733858</font></a></i> 
+<nobr><span class="badge badge-primary"><a data-toggle="tooltip" data-placement="bottom" data-html="true" title="Book">b</a></span> 
+<span class="badge badge-secondary"">l 2573933</span></nobr>
+
+</td>
+<td>Frankenstein, Victor;Harmes, Marcus K</td>
+<td>Auteur</td>
+<td><nobr>2015</nobr></td>
+<td>English</td>
+<td>103 / 1 vol. (100 p.) : illustrations, couv. ill. en coul. ; 19 cm</td>
+<td><nobr><a href="/file.php?id=93554259">1 MB</a></nobr></td>
+<td>pdf</td>
+<td><nobr><a data-toggle="tooltip" data-placement="bottom" data-html="true" title="libgen" href="/ads.php?md5=3828567b338310ddd564be1a0f320008"><span class="badge badge-primary">1</span></a> <a data-toggle="tooltip" data-placement="bottom" data-html="true" title="libgen.xyz" href="https://libgen.xyz/book/3828567b338310ddd564be1a0f320008?utm_source=libgen.li"><span class="badge badge-primary">2</span></a> <a data-toggle="tooltip" data-placement="bottom" data-html="true" title="anna's archive" href="https://en.annas-archive.gl/md5/3828567b338310ddd564be1a0f320008?r=Ax2w6jC"><span class="badge badge-primary">3</span></a> <a data-toggle="tooltip" data-placement="bottom" data-html="true" title="libgen.pw" href="https://libgen.pw/book/3828567b338310ddd564be1a0f320008?utm_source=libgen.li"><span class="badge badge-primary">4</span></a> <a data-toggle="tooltip" data-placement="bottom" data-html="true" title="randombook.org" href="https://randombook.org/book/3828567b338310ddd564be1a0f320008?utm_source=libgen.li"><span class="badge badge-primary">5</span></a> </nobr></td>
+</tr><tr>
+
+<td><a data-toggle="tooltip" data-placement="right" data-html="true" title="Add/Edit : 2020-07-26/2020-07-27; ID: 93603169<br>Making the Monster - Kathryn Harkup" href="edition.php?id=138400317">MAKING THE MONSTER: the science behind mary shelley's frankenstein <i></i></a><br><a data-toggle="tooltip" data-placement="right" data-html="true" title="Add/Edit : 2020-07-26/2020-07-27; ID: 93603169<br>Making the Monster - Kathryn Harkup" href="edition.php?id=138400317"><i><font color="green"> 1472933761; 9781472933768</font></a></i> 
+<nobr><span class="badge badge-primary"><a data-toggle="tooltip" data-placement="bottom" data-html="true" title="Book">b</a></span> 
+<span class="badge badge-secondary"">l 2623017</span></nobr>
+
+</td>
+<td>Frankenstein, Victor;HARKUP, KATHRYN</td>
+<td>Bloomsbury Publishing Plc;Bloomsbury Sigma</td>
+<td><nobr>2019</nobr></td>
+<td>English</td>
+<td>0</td>
+<td><nobr><a href="/file.php?id=93603169">2 MB</a></nobr></td>
+<td>epub</td>
+<td><nobr><a data-toggle="tooltip" data-placement="bottom" data-html="true" title="libgen" href="/ads.php?md5=03b04d8c845ea71c71cd30c7ee6346db"><span class="badge badge-primary">1</span></a> <a data-toggle="tooltip" data-placement="bottom" data-html="true" title="libgen.xyz" href="https://libgen.xyz/book/03b04d8c845ea71c71cd30c7ee6346db?utm_source=libgen.li"><span class="badge badge-primary">2</span></a> <a data-toggle="tooltip" data-placement="bottom" data-html="true" title="anna's archive" href="https://en.annas-archive.gl/md5/03b04d8c845ea71c71cd30c7ee6346db?r=Ax2w6jC"><span class="badge badge-primary">3</span></a> <a data-toggle="tooltip" data-placement="bottom" data-html="true" title="libgen.pw" href="https://libgen.pw/book/03b04d8c845ea71c71cd30c7ee6346db?utm_source=libgen.li"><span class="badge badge-primary">4</span></a> <a data-toggle="tooltip" data-placement="bottom" data-html="true" title="randombook.org" href="https://randombook.org/book/03b04d8c845ea71c71cd30c7ee6346db?utm_source=libgen.li"><span class="badge badge-primary">5</span></a> </nobr></td>
+</tr></tbody></table><table>
+  <tr>
+    <td><script>
+	atOptions = {
+		'key' : '80ff16b446cdd16fda9f69edcec465d4',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script src="https://bauval.org/22/80ff16b446cdd16fda9f69edcec465d4"></script>
+
+</td>
+    <td><script>
+	atOptions = {
+		'key' : '80ff16b446cdd16fda9f69edcec465d4',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script src="https://bauval.org/22/80ff16b446cdd16fda9f69edcec465d4"></script>
+
+</td>
+  </tr> 
+</table><div style="text-align: center;" class="paginator" id="paginator_example_bottom"></div><script type="text/javascript">paginator_example_bottom = new Paginator("paginator_example_bottom", 80, 25, 1, "/index.php?req=frankenstein&curtab=f&order=&ordermode=desc&filesuns=all&page=" );</script><div class="modal fade text-dark" id="googlemodemodal" tabindex="-1" aria-labelledby="googlemodemodalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-lg">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="googlemodemodalLabel">Google mode</h5>
+        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+      <div class="modal-body">
+        
+By default, the search searches for a set of marked fields containing all the words specified in the query in no particular order<br>
+Advanced search mode (Google mode), allows you to set more precise search terms:<br>
+- Quotes: "" - search exactly for the phrase as it is written in the database<br>
+- Mask: * (min 3 chars)- search by part of a word<br>
+- Excluding words: - (minus) - does not display records containing this word, also, these conditions can be combined.<br>
+Example:<br>
+"Physics and Chemistry" Basi * -technology<br>
+means the title of the book contains the exact phrase "Physics and Chemistry", contains the word starting with Basi and does not contain the word technology.<br>
+You can also search for a specific field or view mode that is not displayed for selection in the interface, syntax: field_name:value<br>
+List of add. fields:<br>
+For the Files tab:<br>
+<i>md5</i><br>
+<i>tth</i><br>
+<i>sha1</i><br>
+<i>sha256</i><br>
+<i>crc32</i><br>
+<i>edonkey</i><br>
+<i>doi</i><br>
+
+View modes:<br>
+<i>mode:last</i> - last added entries (for a given object - series, authors, editions, etc.)<br>
+<br>
+<i>fmode:last</i> - last added files (for the given repository)<br>
+<br>
+Add. fields for object "editions" and "files":<br>
+<i>issuevolume</i> - periodical volume<br>
+<i>issuesid</i> - serial ID of the periodical<br>
+<i>issuenumber</i> - the number (within the volume) of the periodical<br>
+<i>issuetnumber</i> is the gross number of the periodical<br>
+<i>issueynumber</i> - intra-annual issue of the periodical<br>
+<i>year</i> - year<br>
+<i>publisherid</i> - Publisher ID<br>
+<i>authorid</i> - Author's ID<br>
+<i>lang</i> - three-letter language code (ISO 639)<br>
+<i>fsize</i> - filesize (MBytes), for example: fsize&gt;10, fsize&lt;20, fsize=15<br>
+<i>ext</i> - File extenstion <br>
+<i>booktopicid</i> - ID of the classifier for books<br>
+<i>tags</i> - Теги (издание, работы, серия)<br>
+<br>
+Add. fields for object "series"<br>
+<i>comtopicid</i> - ID of the classifier for comics<br>
+<i>smtopicid</i> - ID of the classifier for scientific journals<br>
+<i>magtopicid</i> - ID of the classifier for magazines<br>
+<i>issn</i> - ISSN
+
+      </div>
+    </div>
+  </div>
+</div><nav class="navbar sticky-bottom navbar-expand-sm navbar-dark bg-secondary">
+  <div class="collapse navbar-collapse" id="navbarCollapse">
+    <ul class="navbar-nav mr-auto">
+      <li class="nav-item">
+	    <a class="nav-link" href="#" data-toggle="modal" data-target="#dmcamodal">DMCA</a>
+      </li>
+      <li class="nav-item">
+	    <a class="nav-link" href="#" data-toggle="modal" data-target="#aboutmodal">ABOUT</a>
+      </li>
+      <li class="nav-item">
+	    <a class="nav-link" href="#" data-toggle="modal" data-target="#donatemodal" >DONATE</a>
+      </li>
+	
+    </ul>
+	<span class="navbar-text">Users online 7523</span>
+  </div>
+</nav>
+
+<!-- Modal Donate -->
+<div class="modal fade text-dark" id="donatemodal" tabindex="-1" aria-labelledby="donatemodalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="donatemodalLabel">Donate</h5>
+        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+      <div class="modal-body">
+        <a href="bitcoin://bc1qlv9lwa5vncm2jjrxyhddfcvu0z3u5vn0s9672r">Bitcoin</a>
+	<br>
+        <a href="monero:48WhyKv4D9x53SyDFNYuMsHsDzuHXEcht4mWoFtXtE3k4KZ3A7goi3CQWBQQZ3A8PSK7CpwnAFKLnfGiZTAbEpcaCQCghvN">Monero</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Modal About -->
+<div class="modal fade text-dark" id="aboutmodal" tabindex="-1" aria-labelledby="aboutmodalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-lg">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="aboutmodalLabel">About</h5>
+        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+      <div class="modal-body">
+
+
+<div id="about">
+The Library Genesis aggregator is a community aiming at collecting and cataloging items descriptions for the most part of scientific, 
+scientific and technical directions, as well as file metadata. In addition to the descriptions, 
+the aggregator contains only links to third-party resources hosted by users. 
+All information posted on the website is collected from publicly available public Internet resources and is intended solely for informational purposes.  
+</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Modal DMCA -->
+<div class="modal fade text-dark" id="dmcamodal" tabindex="-1" aria-labelledby="dmcamodalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-lg">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="dmcamodalLabel">About</h5>
+        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+      <div class="modal-body">
+
+<div id="dmca">
+Library Genesis - aggregator items is a website that collects and organizes online items from users. 
+Item aggregation is done for fact-finding purposes, and website Library Genesis respects the rights of copyright holders and respect dcma.
+
+     Removing Content From Library Genesis / DMCA Policy
+     Library Genesis respects the intellectual property of others.
+</div>
+
+    <div class="dmca">
+     If you believe that your copyrighted work has been copied in a way that constitutes copyright infringement and is accessible on this site, you may notify our copyright agent, as set forth in the Digital Millennium Copyright Act of 1998 (DMCA). For your complaint to be valid under the DMCA, you must provide the following information when providing notice of the claimed copyright infringement:
+</div>
+    <div class="dmca">
+     * A physical or electronic signature of a person authorized to act on behalf of the copyright owner Identification of the copyrighted work claimed to have been infringed <br />
+     * Identification of the material that is claimed to be infringing or to be the subject of the infringing activity and that is to be removed <br />
+     * Information reasonably sufficient to permit the service provider to contact the complaining party, such as an address, telephone number, and, if available, an electronic mail address <br />
+     * A statement that the complaining party "in good faith believes that use of the material in the manner complained of is not authorized by the copyright owner, its agent, or law" <br />
+     * A statement that the "information in the notification is accurate", and "under penalty of perjury, the complaining party is authorized to act on behalf of the owner of an exclusive right that is allegedly infringed" <br />
+     The above information must be submitted as a written, faxed or emailed notification to the following Designated Agent: ianzlib@protonmail.com. Appeals will be reviewed within 72 hours.</div>
+
+
+      </div>
+    </div>
+  </div>
+</div>
+
+
+	<script src="https://cdn.jsdelivr.net/npm/popper.js@1.12.5/dist/umd/popper.min.js"></script>
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/js/bootstrap.min.js" integrity="sha384-w1Q4orYjBQndcko6MimVbzY0tgp4pWB4lZ7lr30WKz0vr/aWKhXdBNmNb5D92v7s" crossorigin="anonymous"></script>
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-ho+j7jyWK8fNQe+A12Hb8AhRq26LrZ/JpcUGGOn+Y7RsweNrtN/tE3MoK7ZeZDyx" crossorigin="anonymous"></script>
+	<script src="/js/form-validation.js"></script>
+	<script>
+$('[data-toggle="tooltip"]').tooltip();
+$('.btn-tooltip-bottom').tooltip({
+    placement: 'bottom'
+});
+</script>
+
+</body>
+</html>
